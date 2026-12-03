@@ -494,23 +494,23 @@
     const MEETING_NOTES = [
       {
         id: "Đoạn 1",
-        text: "Lan phụ trách thiết kế và hoàn thiện giao diện màn hình chính, deadline trước 17:00 Thứ Tư (04/12)."
+        text: "Lan phụ trách thiết kế giao diện trang đăng nhập, dự kiến hoàn thành trước ngày 10/12."
       },
       {
         id: "Đoạn 2",
-        text: "Minh phụ trách xây dựng API xử lý dữ liệu và kết nối database, deadline trước 12:00 Thứ Năm (05/12)."
+        text: "Minh phụ trách xây dựng API đăng nhập, deadline dự kiến ngày 12/12."
       },
       {
         id: "Đoạn 3",
-        text: "Hùng sẽ thực hiện kiểm thử tích hợp sau khi cả hai phần của Lan và Minh hoàn thành; hiện chưa chốt ngày bắt đầu kiểm thử cụ thể."
+        text: "Hùng kiểm tra tích hợp frontend và backend sau khi hai phần hoàn thành."
       },
       {
         id: "Đoạn 4",
-        text: "Nhóm trưởng sẽ kiểm tra tiến độ chung của cả nhóm vào cuối tuần (Chiều Thứ Sáu) để cập nhật trạng thái."
+        text: "Nhóm trưởng sẽ kiểm tra tiến độ vào cuối tuần."
       },
       {
         id: "Đoạn 5",
-        text: "Ghi chú thêm cuối buổi: Có ý kiến đề xuất dời phần kiểm thử của Hùng sang đầu tuần sau nếu API xong muộn, nhưng chưa thống nhất."
+        text: "Chưa thống nhất chính xác ngày Hùng bắt đầu kiểm thử tích hợp."
       }
     ];
 
@@ -524,10 +524,10 @@
         tasks: [
           {
             id: "t1",
-            task: "Thiết kế và hoàn thiện giao diện màn hình chính",
+            task: "Thiết kế giao diện trang đăng nhập",
             dependency: "",
             assignee: "Lan",
-            deadline: "17:00 Thứ Tư (04/12)",
+            deadline: "Dự kiến hoàn thành trước ngày 10/12",
             evidenceStatus: "Có căn cứ",
             sourceId: "Đoạn 1",
             decision: "pending",
@@ -536,10 +536,10 @@
           },
           {
             id: "t2",
-            task: "Xây dựng API xử lý dữ liệu và kết nối database",
+            task: "Xây dựng API đăng nhập",
             dependency: "",
             assignee: "Minh",
-            deadline: "12:00 Thứ Năm (05/12)",
+            deadline: "Deadline dự kiến ngày 12/12",
             evidenceStatus: "Có căn cứ",
             sourceId: "Đoạn 2",
             decision: "pending",
@@ -548,31 +548,19 @@
           },
           {
             id: "t3",
-            task: "Thực hiện kiểm thử tích hợp",
-            dependency: "Phụ thuộc: Sau khi phần của Lan và Minh hoàn thành",
+            task: "Kiểm tra tích hợp frontend và backend",
+            dependency: "Phụ thuộc: Sau khi hai phần hoàn thành",
             assignee: "Hùng",
-            deadline: "Chưa rõ (chưa chốt ngày bắt đầu)",
+            deadline: "Chưa rõ (chưa thống nhất ngày bắt đầu; chưa nêu deadline)",
             evidenceStatus: "Chưa rõ",
-            sourceId: "Đoạn 3",
-            decision: "pending",
-            flaggedWrong: false,
-            wrongNote: ""
-          },
-          {
-            id: "t4",
-            task: "Chốt lịch kiểm thử nếu API hoàn thành muộn",
-            dependency: "Đề xuất dời sang đầu tuần sau — chưa thống nhất",
-            assignee: "Chưa rõ",
-            deadline: "Chưa rõ",
-            evidenceStatus: "Mâu thuẫn",
-            sourceId: "Đoạn 5",
+            sourceId: "Đoạn 3, Đoạn 5",
             decision: "pending",
             flaggedWrong: false,
             wrongNote: ""
           }
         ],
         monitoring: {
-          text: "Nhóm trưởng kiểm tra tiến độ chung vào cuối tuần (Chiều Thứ Sáu).",
+          text: "Nhóm trưởng sẽ kiểm tra tiến độ vào cuối tuần.",
           sourceId: "Đoạn 4",
           evidenceStatus: "Có căn cứ",
           keptAsNote: true
@@ -612,8 +600,12 @@
 
     function renderNotes(containerId) {
       const el = document.getElementById(containerId);
+      const highlightedIds = (state.highlightedSource || "")
+        .split(",")
+        .map(s => s.trim())
+        .filter(Boolean);
       el.innerHTML = MEETING_NOTES.map(n => {
-        const active = state.highlightedSource === n.id ? "highlighted" : "";
+        const active = highlightedIds.includes(n.id) ? "highlighted" : "";
         return `<div class="note-line ${active}"><span class="note-id">[${n.id}]</span>${escapeHtml(n.text)}</div>`;
       }).join("");
     }

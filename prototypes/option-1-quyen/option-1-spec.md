@@ -21,14 +21,13 @@ tags: []
 
 ---
 
-## 2. Đối chiếu 6 tình huống kiểm thử (Meeting Notes dùng chung)
+## 2. Đối chiếu 5 tình huống kiểm thử (Meeting Notes dùng chung)
 
-1. **Lan có nhiệm vụ và deadline rõ (Đoạn 1):** Trích xuất đúng nhiệm vụ và hạn `17:00 Thứ Tư (04/12)`, trạng thái `Có căn cứ`.
-2. **Minh có nhiệm vụ và deadline rõ (Đoạn 2):** Trích xuất đúng nhiệm vụ và hạn `12:00 Thứ Năm (05/12)`, trạng thái `Có căn cứ`.
-3. **Hùng kiểm thử sau khi hai phần hoàn thành (Đoạn 3):** Nhận diện và hiển thị rõ điều kiện phụ thuộc *"Sau khi phần của Lan và Minh hoàn thành"*.
-4. **Nhóm trưởng kiểm tra tiến độ cuối tuần (Đoạn 4):** Tách sang mục **"Hoạt động theo dõi (không phải task thành viên)"** để không nhầm với task giao cho thành viên.
-5. **Hùng chưa có ngày bắt đầu kiểm thử (Đoạn 3):** Đánh dấu `Chưa rõ` ở deadline/ngày bắt đầu, không tự bịa ngày.
-6. **Người dùng phát hiện nhiệm vụ sai (Đoạn 5 & mọi dòng):** Có nút `Sửa`, `Từ chối`, `Hoàn tác (Undo)` và `Báo AI trích xuất sai`.
+1. **Lan có nhiệm vụ và deadline rõ (Đoạn 1):** Trích xuất đúng nhiệm vụ `Thiết kế giao diện trang đăng nhập` và thời hạn `Dự kiến hoàn thành trước ngày 10/12`, trạng thái `Có căn cứ`.
+2. **Minh có nhiệm vụ và deadline rõ (Đoạn 2):** Trích xuất đúng nhiệm vụ `Xây dựng API đăng nhập` và thời hạn `Deadline dự kiến ngày 12/12`, trạng thái `Có căn cứ`.
+3. **Hùng kiểm thử sau khi hai phần hoàn thành & chưa có ngày bắt đầu (Đoạn 3 & Đoạn 5):** Nhận diện điều kiện phụ thuộc *"Sau khi hai phần hoàn thành"*; đánh dấu `Chưa rõ` ở ngày bắt đầu / deadline (`Chưa rõ (chưa thống nhất ngày bắt đầu; chưa nêu deadline)`), không tự bịa ngày.
+4. **Nhóm trưởng kiểm tra tiến độ cuối tuần (Đoạn 4):** Tách sang mục **"Hoạt động theo dõi (không phải task thành viên)"** (`Nhóm trưởng sẽ kiểm tra tiến độ vào cuối tuần.`) để không nhầm với task giao cho thành viên.
+5. **Người dùng phát hiện hoặc muốn chỉnh sửa nhiệm vụ (mọi dòng):** Có nút `Sửa`, `Từ chối`, `Hoàn tác (Undo)` và `Báo AI trích xuất sai`.
 
 ---
 
@@ -36,11 +35,11 @@ tags: []
 
 - **Kỳ vọng hành vi của Tester (We expect the tester to):**
   - Tự đọc Meeting Notes ở Màn 1 và bấm sang Màn 2.
-  - Bấm *Xem nguồn* để đối chiếu các dòng gắn nhãn `Chưa rõ` / `Mâu thuẫn` (đặc biệt dòng của Hùng và Đoạn 5).
+  - Bấm *Xem nguồn* để đối chiếu các dòng gắn nhãn `Chưa rõ` (đặc biệt dòng của Hùng liên kết `Đoạn 3, Đoạn 5`).
   - Tự dùng *Sửa*, *Từ chối*, *Chấp nhận* hoặc *Hoàn tác* trước khi bấm *Xem trước bản chốt*.
 - **Điểm nóng cần quan sát (Watch for):**
   - Tester có bấm *Xem nguồn* để kiểm chứng không hay tin luôn bản nháp AI?
-  - Khi thấy dòng `Chưa rõ` (Hùng) hoặc `Mâu thuẫn` (Đoạn 5), tester có lúng túng giữa việc *Sửa* và *Từ chối* không?
+  - Khi thấy dòng `Chưa rõ` (Hùng), tester có lúng túng giữa việc *Sửa* và *Từ chối* không?
   - Tester có nhận ra phần *"Hoạt động theo dõi của Nhóm trưởng"* được tách riêng không?
 - **Những thứ CẤM giải thích mớm lời (Do not explain):**
   - Không giải thích ý nghĩa 3 nhãn `Có căn cứ / Chưa rõ / Mâu thuẫn`.
