@@ -32,11 +32,11 @@
 
 | Hành vi | Ghi nhận từ phiên |
 |---|---|
-| First action | Không xác định được: bảng đã có sẵn khi bản ghi bắt đầu. |
+| First action | Nhận được demo product từ file zip và mở lên sẵn sàng dùng thử |
 | Hesitation / misunderstanding | Không đủ căn cứ để xác định điểm do dự hoặc cách hiểu sai cụ thể của tester. |
-| Evidence read / ignored | Chưa chứng minh được tester có mở và đọc nguồn hay không. |
-| Help needed | Có giải thích cơ chế và hướng dẫn bước xem trước; không xác định được số lần tester chủ động yêu cầu trợ giúp. |
-| Correction / recovery | Chưa chứng minh được ai thao tác hoặc tester tự sửa, từ chối hay hoàn tác. |
+| Evidence read / ignored | tester có mở và đọc nguồn. |
+| Help needed | Có giải thích cơ chế và hướng dẫn bước xem trước; 5 lần yêu cầu mở và đọc bước. |
+| Correction / recovery | tester hoàn toàn tự sửa theo hướng dẫn. |
 
 ## 4. Option 2 — Người dùng tạo danh sách, AI kiểm tra theo yêu cầu
 
