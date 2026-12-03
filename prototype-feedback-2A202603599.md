@@ -2,87 +2,89 @@
 
 ## 1. Thông tin phiên thử nghiệm
 
-| Nội dung | Ghi nhận |
+| Trường | Thông tin |
 |---|---|
 | Dự án / Case | BanBiu – Case 6: Meeting Notes |
 | Người điều phối | Nguyễn Xuân Hùng (2A202603599) |
 | Tester | **Người điều phối sẽ tự bổ sung** |
 | Ngày thử nghiệm | 03/12/2026 |
-| Bối cảnh | Xử lý ghi chú và phân công công việc sau cuộc họp |
-| Thứ tự các option được trao đổi | Option 1 → Option 2 → Option 3 |
-| Thời lượng bản ghi | Khoảng 8 phút 54 giây |
+| Hình thức | Trực tuyến qua Discord; có bản ghi màn hình và âm thanh |
+| Thứ tự thảo luận | Option 1 → Option 2 → Option 3 |
+| Thời lượng bản ghi | 08 phút 54 giây |
 
-Người điều phối xác nhận đã xem lại phiên thử. Phiếu được sắp xếp dựa trên bản ghi màn hình và bản chép tự động; các đoạn âm thanh không rõ không được dùng làm trích dẫn nguyên văn. Các mốc là thời gian tính từ đầu video.
+**Cách lập phiếu:** Đối chiếu bản chép tự động từ âm thanh gốc, bản chép sau khi tăng âm những đoạn nhỏ và các khung hình trích theo mốc 15 giây. Bản chép không gắn nhãn người nói và có lỗi nhận dạng tiếng Việt; các ý dưới đây được diễn đạt lại, không phải trích dẫn nguyên văn. Không thể từ khung hình đơn lẻ xác định ai cầm chuột hoặc người thử có đọc một nội dung hay không.
 
-## 2. Mở đầu: bối cảnh và nhiệm vụ
+## 2. Bối cảnh và nhiệm vụ
 
-- **00:08–00:43:** Có trao đổi về việc tham gia họp gần đây và khó khăn trong việc ghi nhận thông tin sau họp. Chi tiết câu trả lời không được chép rõ trong bản nhận dạng tự động.
-- **00:43–01:04:** Giới thiệu hướng sử dụng ứng dụng để ghi nhận và theo dõi công việc sau cuộc họp.
-- **Nhiệm vụ chung:** Xem các phương án xử lý Meeting Notes, tổ chức danh sách việc và cân nhắc cách kiểm tra, gửi hoặc nhắc việc.
+- **00:08–00:43:** Người điều phối hỏi về việc tham gia họp gần đây và khó khăn sau họp. Cuộc trao đổi nhắc đến việc thư ký ghi lại thông tin chính; phần giải thích về khó khăn chưa đủ rõ để ghi chi tiết.
+- **00:43–01:04:** Có giới thiệu về nhu cầu lưu ghi chú sau họp và ứng dụng dạng danh sách công việc. Các prototype sử dụng Meeting Notes giả lập của nhóm.
+- **Nhiệm vụ:** Trải nghiệm các phương án hỗ trợ xử lý công việc sau họp; trao đổi về cách tạo, kiểm tra và triển khai danh sách.
 
-## 3. Option 1 — AI mô phỏng tạo bản nháp
-
-### Diễn biến
-
-- **01:04–01:23:** Giới thiệu cơ chế tạo danh sách bản nháp và thao tác chấp nhận hoặc từ chối.
-- **01:29–02:00:** Có trao đổi về công nghệ AI và khả năng hiển thị trên web, mobile.
-- **02:35–03:40:** Trao đổi thêm về Option 1, tiết kiệm thời gian, giới hạn của AI và bước xem trước danh sách.
-
-### Quan sát
-
-| Nội dung | Ghi nhận |
-|---|---|
-| First action | Ở khung hình giây 20, danh sách đã xuất hiện; chưa ghi được thao tác đầu tiên của tester. |
-| Hesitation / misunderstanding | Không đủ dữ kiện trong bản chép để ghi nhận một tình huống cụ thể. |
-| Evidence / recovery | Chưa ghi nhận được tester đã tự mở nguồn, sửa hoặc hoàn tác. |
-| Help needed | Có thuyết minh tính năng trong phiên; không có số lần yêu cầu hỗ trợ đáng tin cậy. |
-
-## 4. Option 2 — Người dùng tạo danh sách, AI mô phỏng kiểm tra
+## 3. Option 1 — AI tạo bản nháp mô phỏng
 
 ### Diễn biến
 
-- **03:44–04:26:** Chuyển sang Option 2; có giải thích cách tự nhập công việc và yêu cầu kiểm tra những thông tin chưa rõ hoặc mâu thuẫn.
-- **04:26–04:33:** Có trao đổi liên quan đến việc thêm nhiều mục; bản chép chưa đủ rõ để xác định câu hỏi và câu trả lời chính xác.
-- **05:36–05:42:** Có trao đổi về việc giao diện có thể gây rối mắt; bản chép không tách rõ hai người nói, không quy kết đây là nhận xét độc lập của tester.
+- **00:00–01:23:** Màn hình ghi hình đã hiển thị bảng ba công việc; sau phần mở đầu có giới thiệu khả năng tạo bản nháp và chấp nhận hoặc từ chối. Vì bảng đã xuất hiện từ đầu bản ghi, không xác định được thao tác đầu tiên của tester.
+- **01:27–02:00:** Có câu hỏi về công nghệ AI sử dụng và giao diện trên web/mobile. Đây là nội dung trao đổi, không chứng minh prototype đã kết nối model hay có ứng dụng mobile thật.
+- **02:35–03:40:** Thảo luận về bản nháp do AI tạo, quyền kiểm duyệt, tiết kiệm thời gian và khả năng AI làm chưa tốt. Người điều phối có hướng dẫn bước xem trước. Ở khung hình khoảng **03:30**, phần xem trước danh sách xuất hiện.
 
-### Quan sát
+### Observation sheet
 
-| Nội dung | Ghi nhận |
+| Hành vi | Ghi nhận từ phiên |
 |---|---|
-| First action / hesitation | Không xác định chắc thao tác đầu tiên hoặc thời gian do dự của tester. |
-| Evidence | Tại các khung hình lấy mẫu quanh phút 05:00–06:10 có hiển thị vùng kết quả kiểm tra và phần giải thích trên màn hình. Chưa đủ cơ sở kết luận tester đã đọc nguồn. |
-| Help needed / recovery | Có giải thích về cách dùng trong phiên; chưa xác định được số lần hỏi hoặc việc tester tự sửa và kiểm tra lại. |
+| First action | Không xác định được: bảng đã có sẵn khi bản ghi bắt đầu. |
+| Hesitation / misunderstanding | Không đủ căn cứ để xác định điểm do dự hoặc cách hiểu sai cụ thể của tester. |
+| Evidence read / ignored | Chưa chứng minh được tester có mở và đọc nguồn hay không. |
+| Help needed | Có giải thích cơ chế và hướng dẫn bước xem trước; không xác định được số lần tester chủ động yêu cầu trợ giúp. |
+| Correction / recovery | Chưa chứng minh được ai thao tác hoặc tester tự sửa, từ chối hay hoàn tác. |
+
+## 4. Option 2 — Người dùng tạo danh sách, AI kiểm tra theo yêu cầu
+
+### Diễn biến
+
+- **03:44–04:26:** Chuyển sang Option 2. Có giải thích rằng người dùng tự ghi công việc rồi yêu cầu AI kiểm tra; bản chép cũng thể hiện lời chỉ dẫn về các mẫu có sẵn, thêm mục và nút kiểm tra.
+- **04:30–05:00:** Các khung hình lần lượt cho thấy danh sách công việc và vùng kết quả kiểm tra. Từ các khung hình lấy mẫu không thể khẳng định tester hay người điều phối là người bấm.
+- **05:00–06:07:** Trao đổi về mức hữu ích của việc kiểm tra mâu thuẫn và tính rõ ràng của giao diện. Có câu hỏi liệu giao diện có rối mắt hay không, sau đó có phản hồi liên quan đến việc đọc, hiểu các nhiệm vụ và kết quả kiểm tra. Bản chép chưa đủ chắc để gắn nguyên văn hoặc xác định toàn bộ lượt nói.
+
+### Observation sheet
+
+| Hành vi | Ghi nhận từ phiên |
+|---|---|
+| First action | Không đủ căn cứ xác định thao tác đầu tiên của tester. |
+| Hesitation / misunderstanding | Có trao đổi quanh thao tác thêm nhiều mục và vai trò kiểm tra của AI; không xác định được thời gian do dự hoặc lời chính xác của từng người. |
+| Evidence read / ignored | Vùng giải thích/kết quả kiểm tra hiển thị trong các khung hình khoảng **05:00–06:00**; chưa đủ căn cứ nói tester đã đọc nguồn. |
+| Help needed | Có thuyết minh và chỉ dẫn trong quá trình thử; không ghi được số lần tester yêu cầu hỗ trợ. |
+| Correction / recovery | Bản lấy mẫu chưa chứng minh được tester tự sửa, bỏ qua hoặc kiểm tra lại. |
 
 ## 5. Option 3 — Tạo bảng, gửi và nhắc việc mô phỏng
 
 ### Diễn biến
 
-- **06:07–06:34:** Giới thiệu Option 3, khu vực gửi và nhắc việc.
-- **06:34–06:50:** Có trao đổi về việc nhận nhắc ở nơi khác, ví dụ qua tin nhắn. Đây là nội dung được nêu trong cuộc trao đổi; bản chép không đủ rõ để xác định chính xác từng người nói.
-- **07:46–08:10:** Có nhắc đến cách trình bày lịch và giới hạn của bản demo; chưa đủ rõ để ghi chi tiết thao tác.
+- **06:07–06:34:** Giới thiệu Option 3 và khu vực xem trước, gửi và nhắc việc. Ở khung hình **06:15**, giao diện gửi và nhắc mô phỏng hiển thị cùng bảng công việc.
+- **06:34–06:52:** Có trao đổi về việc nhắc hạn chỉ trong ứng dụng và khả năng nhắc ở nơi khác. Trong hội thoại có mô tả về thông báo trên app; **bản prototype hiện tại chỉ mô phỏng và không tạo thông báo thật**, vì vậy không xem lời mô tả đó là bằng chứng tính năng đã hoạt động.
+- **07:14–08:10:** Trao đổi về cải thiện giao diện, cách tổ chức ba option và lịch; sau đó có nhắc rằng bản demo chưa thể thao tác chi tiết tất cả nút. Một số câu chưa rõ người nói hoặc nội dung chính xác, nên chưa quy thành yêu cầu cụ thể của tester.
 
-### Quan sát
+### Observation sheet
 
-| Nội dung | Ghi nhận |
+| Hành vi | Ghi nhận từ phiên |
 |---|---|
-| First action / hesitation | Chưa xác định được thao tác đầu tiên hoặc thời gian do dự của tester. |
-| Evidence / recovery | Không đủ dữ liệu để khẳng định tester đã tự xem nguồn, sửa hoặc dùng Undo. |
-| Help needed | Người điều phối có giải thích chức năng; không xác định được số lần tester yêu cầu hỗ trợ. |
-| Giới hạn prototype | Bản nháp, gửi và nhắc đều mô phỏng; chưa có tin nhắn hoặc thông báo thật. |
+| First action | Không xác định chắc người thử bắt đầu ở đâu hoặc ai thao tác. |
+| Hesitation / misunderstanding | Có trao đổi về nơi nhận nhắc việc; chưa thể kết luận người thử đã hiểu sai hay gặp lỗi khi đặt lịch. |
+| Evidence read / ignored | Chưa có bằng chứng đủ rõ về việc tester mở nguồn hoặc đọc cảnh báo. |
+| Help needed | Có giới thiệu và giải thích khu vực gửi/nhắc; không có số lần hỏi đáng tin cậy. |
+| Correction / recovery | Chưa xác minh được việc tester tự sửa, hoàn tác, tạm dừng hay đổi lịch. |
 
-## 6. So sánh và lựa chọn
+## 6. Lựa chọn và đánh đổi
 
-- **07:14–07:33:** Có trao đổi về giao diện và cách tổ chức ba phương án; bản chép không đủ chắc để ghi lời người dùng nguyên văn.
-- **Phương án được chọn:** Option 1. Theo xác nhận của người điều phối, người thử chọn phương án này vì thấy hữu ích.
-- **Trade-off:** Chưa ghi nhận được sự đánh đổi cụ thể; không tự suy đoán.
-- **Counter-evidence / giới hạn:** Phiên có thuyết minh thao tác và câu hỏi về mức hữu ích. Điều đó có thể ảnh hưởng việc đánh giá người dùng tự hiểu giao diện.
+Người điều phối xác nhận người thử chọn **Option 1 vì thấy hữu ích**. Bản chép tự động không ghi nhận rõ sự đánh đổi cụ thể; không bổ sung lý do chi tiết hoặc lời trích dẫn chưa được xác minh.
 
-## 7. Tổng hợp bốn tầng
+## 7. Tổng hợp và giới hạn
 
-**Observed:** Trong video có trao đổi lần lượt về cả ba option, cơ chế kiểm tra và cách nhắc việc. Có hướng dẫn trong quá trình thử. Các điểm thao tác cụ thể chưa thể phân biệt đầy đủ từ các khung hình lấy mẫu.
+| Tầng | Nội dung |
+|---|---|
+| **Observed** | Video thể hiện cuộc trao đổi về cả ba option; có phần hướng dẫn thao tác, thảo luận về kiểm tra công việc và nơi nhận nhắc việc. Các khung hình cho thấy trạng thái giao diện tại các mốc được nêu ở trên. |
+| **Interpreted** | Cách trình bày giao diện và kênh nhận nhắc là những chủ đề nên tìm hiểu thêm; một cuộc trao đổi không đủ để khái quát nhu cầu của người dùng. |
+| **Decided – Next Change** | Chưa chốt ở mức nhóm. Cần đối chiếu ba phiếu rồi thống nhất đúng một thay đổi dựa trên bằng chứng. |
+| **Still Unproven** | Sự đánh đổi của tester; khả năng người dùng tự hoàn thành ba luồng khi không có hướng dẫn; mức độ lặp lại ở các phiên khác và giá trị thị trường. |
 
-**Interpreted:** Kênh nhắc việc và cách trình bày các phương án là những chủ đề có thể cần tiếp tục tìm hiểu; đây chưa phải kết luận về nhu cầu chung của người dùng.
-
-**Decided — Next Change:** Nhóm sẽ đối chiếu ba phiếu và thống nhất đúng một thay đổi; phiên này chưa đủ để tự chốt thay nhóm.
-
-**Still Unproven:** Chưa ghi nhận được sự đánh đổi cụ thể; chưa chứng minh người dùng có thể tự hoàn thành cả ba luồng khi không có hướng dẫn, hoặc sản phẩm đã được thị trường kiểm chứng.
+**Giới hạn phiên:** Người điều phối có thuyết minh cách dùng và đặt một số câu hỏi hướng đến tính hữu ích hoặc giao diện. Vì vậy không coi phiên này là bằng chứng rằng người thử đã tự hiểu và tự hoàn thành mọi thao tác. Tên tester để trống theo yêu cầu người điều phối; bản ghi gốc được giữ riêng, không đưa vào repo.
