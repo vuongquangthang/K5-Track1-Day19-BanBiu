@@ -6,7 +6,7 @@
 |---|---|
 | Dự án / Case | BanBiu – Case 6: Meeting Notes |
 | Người điều phối | Nguyễn Xuân Hùng (2A202603599) |
-| Tester | **Người điều phối sẽ tự bổ sung** |
+| Tester | **QA của 1 công ty game** |
 | Ngày thử nghiệm | 03/12/2026 |
 | Hình thức | Trực tuyến qua Discord; có bản ghi màn hình và âm thanh |
 | Thứ tự thảo luận | Option 1 → Option 2 → Option 3 |
