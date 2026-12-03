@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Option 1 – AI Trích Xuất Bản Nháp &amp; Xác Nhận</title>
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --surface: #ffffff;
+      --border: #dfe3e8;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --primary: #2563eb;
+      --primary-hover: #1d4ed8;
+      --ok-bg: #ecfdf5;
+      --ok-text: #065f46;
+      --ok-border: #a7f3d0;
+      --warn-bg: #fffbeb;
+      --warn-text: #92400e;
+      --warn-border: #fde68a;
+      --err-bg: #fef2f2;
+      --err-text: #991b1b;
+      --err-border: #fecaca;
+      --highlight: #fef08a;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    .topbar {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      font-weight: 700;
+      font-size: 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .tag {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: #eff6ff;
+      color: #1e40af;
+      border: 1px solid #bfdbfe;
+    }
+
+    .steps {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      font-size: 13px;
+    }
+    .step {
+      padding: 4px 10px;
+      border-radius: 6px;
+      color: var(--muted);
+      border: 1px solid transparent;
+    }
+    .step.active {
+      color: var(--primary);
+      background: #eff6ff;
+      border-color: #bfdbfe;
+      font-weight: 600;
+    }
+    .step.done {
+      color: var(--ok-text);
+      background: var(--ok-bg);
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 24px auto;
+      padding: 0 20px 48px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 16px;
+    }
+
+    h1 { font-size: 20px; margin: 0 0 8px; }
+    h2 { font-size: 16px; margin: 0 0 12px; }
+    p { margin: 0 0 10px; }
+    .muted { color: var(--muted); font-size: 13px; }
+
+    .notice {
+      padding: 12px 14px;
+      border-radius: 8px;
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      font-size: 13px;
+      margin-bottom: 16px;
+    }
+    .notice.warn {
+      background: var(--warn-bg);
+      border-color: var(--warn-border);
+      color: var(--warn-text);
+    }
+    .notice.ok {
+      background: var(--ok-bg);
+      border-color: var(--ok-border);
+      color: var(--ok-text);
+    }
+
+    .notes-box {
+      background: #fafafa;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px;
+      font-size: 14px;
+    }
+    .note-line {
+      padding: 6px 8px;
+      border-radius: 6px;
+      margin-bottom: 6px;
+      transition: background 0.2s;
+    }
+    .note-line:last-child { margin-bottom: 0; }
+    .note-line.highlighted {
+      background: var(--highlight);
+      outline: 2px solid #eab308;
+    }
+    .note-id {
+      font-weight: 700;
+      color: var(--primary);
+      margin-right: 6px;
+      font-size: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      cursor: pointer;
+    }
+    .btn:hover:not(:disabled) { background: #f3f4f6; }
+    .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+    .btn-primary {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+    }
+    .btn-primary:hover:not(:disabled) { background: var(--primary-hover); }
+    .btn-sm { padding: 4px 9px; font-size: 12px; }
+    .btn-ok {
+      background: var(--ok-bg);
+      border-color: var(--ok-border);
+      color: var(--ok-text);
+    }
+    .btn-danger {
+      background: var(--err-bg);
+      border-color: var(--err-border);
+      color: var(--err-text);
+    }
+    .btn-warn {
+      background: var(--warn-bg);
+      border-color: var(--warn-border);
+      color: var(--warn-text);
+    }
+
+    .toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+    .toolbar-group {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .split {
+      display: grid;
+      grid-template-columns: 340px 1fr;
+      gap: 16px;
+      align-items: start;
+    }
+    @media (max-width: 900px) {
+      .split { grid-template-columns: 1fr; }
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 10px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: #f9fafb;
+      font-weight: 600;
+      font-size: 12px;
+      color: #374151;
+    }
+    tr.row-unclear { background: #fffdf5; }
+    tr.row-rejected {
+      opacity: 0.52;
+      background: #f9fafb;
+      text-decoration: line-through;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .badge-ok {
+      background: var(--ok-bg);
+      color: var(--ok-text);
+      border: 1px solid var(--ok-border);
+    }
+    .badge-warn {
+      background: var(--warn-bg);
+      color: var(--warn-text);
+      border: 1px solid var(--warn-border);
+    }
+    .badge-err {
+      background: var(--err-bg);
+      color: var(--err-text);
+      border: 1px solid var(--err-border);
+    }
+    .badge-neutral {
+      background: #f3f4f6;
+      color: #374151;
+      border: 1px solid var(--border);
+    }
+
+    input[type="text"], select {
+      width: 100%;
+      padding: 6px 8px;
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      font-size: 13px;
+      font-family: inherit;
+    }
+    .actions-col {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      min-width: 135px;
+    }
+    .actions-row {
+      display: flex;
+      gap: 5px;
+      flex-wrap: wrap;
+    }
+
+    .source-link {
+      color: var(--primary);
+      background: none;
+      border: none;
+      padding: 0;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: underline;
+    }
+
+    .hidden { display: none; }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(17, 24, 39, 0.45);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 50;
+    }
+    .modal-backdrop.hidden { display: none; }
+    .modal {
+      background: var(--surface);
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      max-width: 460px;
+      width: 100%;
+      padding: 20px;
+    }
+    .field { margin-bottom: 12px; }
+    .field label {
+      display: block;
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="brand">
+      <span>Trình xử lý sau họp</span>
+      <span class="tag">Option 1: AI Trích Xuất Bản Nháp</span>
+    </div>
+
+    <div class="steps" id="stepIndicator">
+      <span class="step active" data-step="1">1. Bối cảnh chung</span>
+      <span>→</span>
+      <span class="step" data-step="2">2. Rà soát bản nháp AI</span>
+      <span>→</span>
+      <span class="step" data-step="3">3. Xem trước &amp; Xác nhận</span>
+    </div>
+
+    <button class="btn btn-sm" id="btnReset" title="Đưa prototype về trạng thái ban đầu">↻ Reset về ban đầu</button>
+  </header>
+
+  <main class="container">
+    <!-- MÀN HÌNH 1: COMMON CONTEXT -->
+    <section id="screen1">
+      <div class="card">
+        <h1>Màn hình 1: Nội dung cuộc họp nhóm (Common Context)</h1>
+        <p class="muted">
+          Tình huống: Cuộc họp nhóm trực tuyến vừa kết thúc. Bạn đóng vai <strong>người điều phối</strong>, cần chốt danh sách nhiệm vụ, người phụ trách và deadline thống nhất cho cả nhóm.
+        </p>
+
+        <div class="notice">
+          <strong>Kỳ vọng &amp; Giới hạn của AI (Option 1):</strong> Hệ thống sẽ tự phân tích Meeting Notes bên dưới để tạo <strong>bản nháp nhiệm vụ</strong> và gắn nhãn trạng thái (<em>Có căn cứ / Chưa rõ / Mâu thuẫn</em>). AI <strong>không tự suy đoán</strong> người phụ trách hoặc deadline bị thiếu — bạn cần rà soát, chỉnh sửa trước khi xác nhận.
+        </div>
+
+        <h2>Meeting Notes dùng chung</h2>
+        <div class="notes-box" id="commonNotesScreen1"></div>
+
+        <div style="margin-top: 16px; display: flex; justify-content: flex-end;">
+          <button class="btn btn-primary" id="btnAnalyze">Phân tích &amp; Tạo bản nháp nhiệm vụ →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- MÀN HÌNH 2: CRITICAL INTERACTION -->
+    <section id="screen2" class="hidden">
+      <div class="notice">
+        <strong>Bản nháp do AI trích xuất (chưa chốt):</strong> Bấm <em>Xem nguồn</em> để đối chiếu câu gốc trong Meeting Notes. Kiểm tra kỹ các mục gắn nhãn <strong>Chưa rõ</strong> hoặc <strong>Mâu thuẫn</strong>, sau đó chọn <em>Chấp nhận</em>, <em>Sửa</em>, <em>Từ chối</em> hoặc <em>Báo AI sai</em>.
+      </div>
+
+      <div class="split">
+        <!-- Cột trái: Nguồn Meeting Notes để đối chiếu -->
+        <aside class="card">
+          <h2>Meeting Notes gốc</h2>
+          <p class="muted">Bấm "Xem nguồn" ở bảng bên phải để tô sáng đoạn trích tương ứng.</p>
+          <div class="notes-box" id="referenceNotes"></div>
+        </aside>
+
+        <!-- Cột phải: Bảng bản nháp + Ghi chú theo dõi -->
+        <div>
+          <div class="card">
+            <div class="toolbar">
+              <h2 style="margin:0;">Danh sách nhiệm vụ bản nháp</h2>
+              <div class="toolbar-group">
+                <button class="btn btn-sm" id="btnUndo" disabled>↶ Hoàn tác (Undo)</button>
+                <button class="btn btn-sm" id="btnAddManual">+ Thêm việc thủ công</button>
+              </div>
+            </div>
+
+            <div style="overflow-x: auto;">
+              <table>
+                <thead>
+                  <tr>
+                    <th style="width: 24%;">Nhiệm vụ &amp; Phụ thuộc</th>
+                    <th style="width: 14%;">Người phụ trách</th>
+                    <th style="width: 15%;">Deadline</th>
+                    <th style="width: 14%;">Trạng thái &amp; Nguồn</th>
+                    <th style="width: 33%;">Kiểm soát (Control &amp; Feedback)</th>
+                  </tr>
+                </thead>
+                <tbody id="draftTableBody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Tách riêng hoạt động theo dõi của Nhóm trưởng -->
+          <div class="card">
+            <div class="toolbar" style="margin-bottom: 8px;">
+              <h2 style="margin:0;">Hoạt động theo dõi (không phải task thành viên)</h2>
+              <span class="badge badge-neutral">Đã tách riêng</span>
+            </div>
+            <div id="monitoringBox"></div>
+          </div>
+
+          <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
+            <button class="btn" id="btnBackTo1">← Quay lại Meeting Notes</button>
+            <button class="btn btn-primary" id="btnToPreview">Xem trước bản chốt (Preview) →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MÀN HÌNH 3: RESULT / USER DECISION -->
+    <section id="screen3" class="hidden">
+      <div class="card">
+        <h1>Màn hình 3: Xem trước &amp; Xác nhận danh sách công việc</h1>
+        <p class="muted">Kiểm tra lại danh sách sẽ chốt cho nhóm. Các mục bị <em>Từ chối</em> đã được loại bỏ.</p>
+
+        <div id="previewAlert"></div>
+
+        <div style="overflow-x: auto; margin-bottom: 16px;">
+          <table>
+            <thead>
+              <tr>
+                <th>Nhiệm vụ &amp; Điều kiện phụ thuộc</th>
+                <th>Người phụ trách</th>
+                <th>Deadline</th>
+                <th>Trạng thái thông tin</th>
+                <th>Quyết định của bạn</th>
+              </tr>
+            </thead>
+            <tbody id="previewTableBody"></tbody>
+          </table>
+        </div>
+
+        <div id="feedbackSummaryBox" class="notice" style="margin-bottom: 16px;"></div>
+
+        <div id="confirmedBanner" class="notice ok hidden">
+          <strong>Đã xác nhận danh sách công việc (mô phỏng Option 1).</strong> Danh sách đã sẵn sàng để chia sẻ cho nhóm. Bạn có thể bấm <em>Hoàn tác</em> hoặc <em>Reset về ban đầu</em> cho lượt thử nghiệm tiếp theo.
+        </div>
+
+        <div style="display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap;">
+          <div class="toolbar-group">
+            <button class="btn" id="btnBackTo2">← Quay lại chỉnh sửa</button>
+            <button class="btn" id="btnUndoScreen3" disabled>↶ Hoàn tác (Undo)</button>
+          </div>
+          <button class="btn btn-primary" id="btnConfirmFinal">✓ Xác nhận &amp; Chốt danh sách</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal Thêm việc thủ công -->
+  <div class="modal-backdrop hidden" id="manualModal">
+    <div class="modal">
+      <h2>Thêm nhiệm vụ thủ công</h2>
+      <div class="field">
+        <label for="mTask">Tên nhiệm vụ</label>
+        <input type="text" id="mTask" placeholder="Ví dụ: Cập nhật tài liệu API" />
+      </div>
+      <div class="field">
+        <label for="mAssignee">Người phụ trách</label>
+        <input type="text" id="mAssignee" placeholder="Ví dụ: Lan" />
+      </div>
+      <div class="field">
+        <label for="mDeadline">Deadline</label>
+        <input type="text" id="mDeadline" placeholder="Ví dụ: 17:00 Thứ Sáu 06/12" />
+      </div>
+      <div class="field">
+        <label for="mDep">Điều kiện phụ thuộc (nếu có)</label>
+        <input type="text" id="mDep" placeholder="Không bắt buộc" />
+      </div>
+      <div style="display: flex; justify-content: flex-end; gap: 8px; margin-top: 14px;">
+        <button class="btn" id="btnCancelManual">Hủy</button>
+        <button class="btn btn-primary" id="btnSaveManual">Thêm vào danh sách</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const MEETING_NOTES = [
+      {
+        id: "Đoạn 1",
+        text: "Lan phụ trách thiết kế và hoàn thiện giao diện màn hình chính, deadline trước 17:00 Thứ Tư (04/12)."
+      },
+      {
+        id: "Đoạn 2",
+        text: "Minh phụ trách xây dựng API xử lý dữ liệu và kết nối database, deadline trước 12:00 Thứ Năm (05/12)."
+      },
+      {
+        id: "Đoạn 3",
+        text: "Hùng sẽ thực hiện kiểm thử tích hợp sau khi cả hai phần của Lan và Minh hoàn thành; hiện chưa chốt ngày bắt đầu kiểm thử cụ thể."
+      },
+      {
+        id: "Đoạn 4",
+        text: "Nhóm trưởng sẽ kiểm tra tiến độ chung của cả nhóm vào cuối tuần (Chiều Thứ Sáu) để cập nhật trạng thái."
+      },
+      {
+        id: "Đoạn 5",
+        text: "Ghi chú thêm cuối buổi: Có ý kiến đề xuất dời phần kiểm thử của Hùng sang đầu tuần sau nếu API xong muộn, nhưng chưa thống nhất."
+      }
+    ];
+
+    function createInitialState() {
+      return {
+        screen: 1,
+        highlightedSource: null,
+        editingId: null,
+        confirmed: false,
+        history: [],
+        tasks: [
+          {
+            id: "t1",
+            task: "Thiết kế và hoàn thiện giao diện màn hình chính",
+            dependency: "",
+            assignee: "Lan",
+            deadline: "17:00 Thứ Tư (04/12)",
+            evidenceStatus: "Có căn cứ",
+            sourceId: "Đoạn 1",
+            decision: "pending",
+            flaggedWrong: false,
+            wrongNote: ""
+          },
+          {
+            id: "t2",
+            task: "Xây dựng API xử lý dữ liệu và kết nối database",
+            dependency: "",
+            assignee: "Minh",
+            deadline: "12:00 Thứ Năm (05/12)",
+            evidenceStatus: "Có căn cứ",
+            sourceId: "Đoạn 2",
+            decision: "pending",
+            flaggedWrong: false,
+            wrongNote: ""
+          },
+          {
+            id: "t3",
+            task: "Thực hiện kiểm thử tích hợp",
+            dependency: "Phụ thuộc: Sau khi phần của Lan và Minh hoàn thành",
+            assignee: "Hùng",
+            deadline: "Chưa rõ (chưa chốt ngày bắt đầu)",
+            evidenceStatus: "Chưa rõ",
+            sourceId: "Đoạn 3",
+            decision: "pending",
+            flaggedWrong: false,
+            wrongNote: ""
+          },
+          {
+            id: "t4",
+            task: "Chốt lịch kiểm thử nếu API hoàn thành muộn",
+            dependency: "Đề xuất dời sang đầu tuần sau — chưa thống nhất",
+            assignee: "Chưa rõ",
+            deadline: "Chưa rõ",
+            evidenceStatus: "Mâu thuẫn",
+            sourceId: "Đoạn 5",
+            decision: "pending",
+            flaggedWrong: false,
+            wrongNote: ""
+          }
+        ],
+        monitoring: {
+          text: "Nhóm trưởng kiểm tra tiến độ chung vào cuối tuần (Chiều Thứ Sáu).",
+          sourceId: "Đoạn 4",
+          evidenceStatus: "Có căn cứ",
+          keptAsNote: true
+        }
+      };
+    }
+
+    let state = createInitialState();
+
+    function pushHistory() {
+      const snapshot = JSON.parse(JSON.stringify({
+        tasks: state.tasks,
+        monitoring: state.monitoring,
+        confirmed: state.confirmed,
+        editingId: state.editingId
+      }));
+      state.history.push(snapshot);
+    }
+
+    function undo() {
+      if (state.history.length === 0) return;
+      const prev = state.history.pop();
+      state.tasks = prev.tasks;
+      state.monitoring = prev.monitoring;
+      state.confirmed = prev.confirmed;
+      state.editingId = prev.editingId;
+      render();
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function renderNotes(containerId) {
+      const el = document.getElementById(containerId);
+      el.innerHTML = MEETING_NOTES.map(n => {
+        const active = state.highlightedSource === n.id ? "highlighted" : "";
+        return `<div class="note-line ${active}"><span class="note-id">[${n.id}]</span>${escapeHtml(n.text)}</div>`;
+      }).join("");
+    }
+
+    function badgeForEvidence(status) {
+      if (status === "Có căn cứ") return `<span class="badge badge-ok">Có căn cứ</span>`;
+      if (status === "Chưa rõ") return `<span class="badge badge-warn">Chưa rõ</span>`;
+      return `<span class="badge badge-err">Mâu thuẫn</span>`;
+    }
+
+    function badgeForDecision(decision) {
+      if (decision === "accepted") return `<span class="badge badge-ok">Đã chấp nhận</span>`;
+      if (decision === "rejected") return `<span class="badge badge-err">Đã từ chối</span>`;
+      return `<span class="badge badge-neutral">Chờ xem xét</span>`;
+    }
+
+    function renderScreen2() {
+      renderNotes("referenceNotes");
+      const tbody = document.getElementById("draftTableBody");
+
+      tbody.innerHTML = state.tasks.map(item => {
+        const isEditing = state.editingId === item.id;
+        const rowClass =
+          item.decision === "rejected"
+            ? "row-rejected"
+            : item.evidenceStatus !== "Có căn cứ"
+            ? "row-unclear"
+            : "";
+
+        if (isEditing) {
+          return `
+            <tr class="${rowClass}">
+              <td>
+                <input type="text" id="edit-task-${item.id}" value="${escapeHtml(item.task)}" />
+                <input type="text" id="edit-dep-${item.id}" value="${escapeHtml(item.dependency)}" placeholder="Điều kiện phụ thuộc (nếu có)" style="margin-top:6px;" />
+              </td>
+              <td><input type="text" id="edit-assignee-${item.id}" value="${escapeHtml(item.assignee)}" /></td>
+              <td><input type="text" id="edit-deadline-${item.id}" value="${escapeHtml(item.deadline)}" /></td>
+              <td>
+                <select id="edit-status-${item.id}">
+                  <option value="Có căn cứ" ${item.evidenceStatus === "Có căn cứ" ? "selected" : ""}>Có căn cứ</option>
+                  <option value="Chưa rõ" ${item.evidenceStatus === "Chưa rõ" ? "selected" : ""}>Chưa rõ</option>
+                  <option value="Mâu thuẫn" ${item.evidenceStatus === "Mâu thuẫn" ? "selected" : ""}>Mâu thuẫn</option>
+                </select>
+                <div class="muted" style="margin-top:4px;">${escapeHtml(item.sourceId)}</div>
+              </td>
+              <td>
+                <div class="actions-row">
+                  <button class="btn btn-sm btn-primary" onclick="saveEdit('${item.id}')">Lưu sửa</button>
+                  <button class="btn btn-sm" onclick="cancelEdit()">Hủy</button>
+                </div>
+              </td>
+            </tr>
+          `;
+        }
+
+        return `
+          <tr class="${rowClass}">
+            <td>
+              <div><strong>${escapeHtml(item.task)}</strong></div>
+              ${item.dependency ? `<div class="muted" style="margin-top:4px;">${escapeHtml(item.dependency)}</div>` : ""}
+              ${item.flaggedWrong ? `<div style="margin-top:6px;"><span class="badge badge-err">Đã báo AI trích xuất sai</span></div>` : ""}
+            </td>
+            <td>${escapeHtml(item.assignee)}</td>
+            <td>${escapeHtml(item.deadline)}</td>
+            <td>
+              <div style="margin-bottom:6px;">${badgeForEvidence(item.evidenceStatus)}</div>
+              <div>
+                ${
+                  item.sourceId === "Nhập thủ công"
+                    ? `<span class="muted">Nhập thủ công</span>`
+                    : `<button class="source-link" onclick="highlightSource('${item.sourceId}')">Xem nguồn (${escapeHtml(item.sourceId)})</button>`
+                }
+              </div>
+              <div style="margin-top:6px;">${badgeForDecision(item.decision)}</div>
+            </td>
+            <td>
+              <div class="actions-col">
+                <div class="actions-row">
+                  <button class="btn btn-sm btn-ok" onclick="setDecision('${item.id}', 'accepted')">✓ Chấp nhận</button>
+                  <button class="btn btn-sm" onclick="startEdit('${item.id}')">✎ Sửa</button>
+                  <button class="btn btn-sm btn-danger" onclick="setDecision('${item.id}', 'rejected')">✕ Từ chối</button>
+                </div>
+                <div class="actions-row">
+                  <button class="btn btn-sm ${item.flaggedWrong ? "btn-warn" : ""}" onclick="toggleWrong('${item.id}')">
+                    ${item.flaggedWrong ? "Đã đánh dấu AI sai (Bỏ)" : "⚑ Báo AI trích xuất sai"}
+                  </button>
+                </div>
+              </div>
+            </td>
+          </tr>
+        `;
+      }).join("");
+
+      const monEl = document.getElementById("monitoringBox");
+      monEl.innerHTML = `
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap;">
+          <div>
+            <div><strong>${escapeHtml(state.monitoring.text)}</strong></div>
+            <div class="muted" style="margin-top:4px;">
+              Trạng thái: ${badgeForEvidence(state.monitoring.evidenceStatus)} ·
+              <button class="source-link" onclick="highlightSource('${state.monitoring.sourceId}')">Xem nguồn (${state.monitoring.sourceId})</button>
+            </div>
+          </div>
+          <button class="btn btn-sm" onclick="toggleMonitoring()">
+            ${state.monitoring.keptAsNote ? "Ẩn ghi chú này" : "Hiện lại ghi chú"}
+          </button>
+        </div>
+      `;
+
+      document.getElementById("btnUndo").disabled = state.history.length === 0;
+    }
+
+    function renderScreen3() {
+      const activeTasks = state.tasks.filter(t => t.decision !== "rejected");
+      const unclearCount = activeTasks.filter(t => t.evidenceStatus !== "Có căn cứ").length;
+      const wrongCount = state.tasks.filter(t => t.flaggedWrong).length;
+
+      const alertEl = document.getElementById("previewAlert");
+      if (unclearCount > 0) {
+        alertEl.innerHTML = `
+          <div class="notice warn">
+            <strong>Cảnh báo:</strong> Hiện còn <strong>${unclearCount}</strong> nhiệm vụ đang ở trạng thái <em>Chưa rõ</em> hoặc <em>Mâu thuẫn</em>. Bạn có thể quay lại sửa hoặc vẫn xác nhận để nhóm tự chốt thêm.
+          </div>
+        `;
+      } else {
+        alertEl.innerHTML = `
+          <div class="notice ok">
+            Tất cả nhiệm vụ trong bản xem trước đều đã rõ người phụ trách và deadline.
+          </div>
+        `;
+      }
+
+      const tbody = document.getElementById("previewTableBody");
+      if (activeTasks.length === 0) {
+        tbody.innerHTML = `<tr><td colspan="5" class="muted">Không còn nhiệm vụ nào được giữ lại.</td></tr>`;
+      } else {
+        tbody.innerHTML = activeTasks.map(item => `
+          <tr>
+            <td>
+              <strong>${escapeHtml(item.task)}</strong>
+              ${item.dependency ? `<div class="muted" style="margin-top:4px;">${escapeHtml(item.dependency)}</div>` : ""}
+            </td>
+            <td>${escapeHtml(item.assignee)}</td>
+            <td>${escapeHtml(item.deadline)}</td>
+            <td>${badgeForEvidence(item.evidenceStatus)}</td>
+            <td>${badgeForDecision(item.decision)}</td>
+          </tr>
+        `).join("");
+      }
+
+      document.getElementById("feedbackSummaryBox").innerHTML = `
+        <strong>Phản hồi mô phỏng (chỉ áp dụng cho phiên hiện tại):</strong>
+        Số mục người dùng đánh dấu AI trích xuất sai: <strong>${wrongCount}</strong>.
+        ${state.monitoring.keptAsNote ? ` | Ghi chú theo dõi tách riêng: <em>${escapeHtml(state.monitoring.text)}</em>` : ""}
+      `;
+
+      document.getElementById("confirmedBanner").classList.toggle("hidden", !state.confirmed);
+      document.getElementById("btnUndoScreen3").disabled = state.history.length === 0;
+    }
+
+    function render() {
+      document.getElementById("screen1").classList.toggle("hidden", state.screen !== 1);
+      document.getElementById("screen2").classList.toggle("hidden", state.screen !== 2);
+      document.getElementById("screen3").classList.toggle("hidden", state.screen !== 3);
+
+      document.querySelectorAll("#stepIndicator .step").forEach(el => {
+        const s = Number(el.dataset.step);
+        el.classList.remove("active", "done");
+        if (s === state.screen) el.classList.add("active");
+        else if (s < state.screen) el.classList.add("done");
+      });
+
+      renderNotes("commonNotesScreen1");
+      if (state.screen === 2) renderScreen2();
+      if (state.screen === 3) renderScreen3();
+    }
+
+    window.highlightSource = function(sourceId) {
+      state.highlightedSource = sourceId;
+      renderNotes("referenceNotes");
+    };
+
+    window.setDecision = function(id, decision) {
+      pushHistory();
+      const item = state.tasks.find(t => t.id === id);
+      if (item) {
+        item.decision = item.decision === decision ? "pending" : decision;
+        state.confirmed = false;
+      }
+      render();
+    };
+
+    window.startEdit = function(id) {
+      state.editingId = id;
+      render();
+    };
+
+    window.cancelEdit = function() {
+      state.editingId = null;
+      render();
+    };
+
+    window.saveEdit = function(id) {
+      pushHistory();
+      const item = state.tasks.find(t => t.id === id);
+      if (item) {
+        item.task = document.getElementById(`edit-task-${id}`).value.trim() || item.task;
+        item.dependency = document.getElementById(`edit-dep-${id}`).value.trim();
+        item.assignee = document.getElementById(`edit-assignee-${id}`).value.trim() || "Chưa rõ";
+        item.deadline = document.getElementById(`edit-deadline-${id}`).value.trim() || "Chưa rõ";
+        item.evidenceStatus = document.getElementById(`edit-status-${id}`).value;
+        item.decision = "accepted";
+        state.confirmed = false;
+      }
+      state.editingId = null;
+      render();
+    };
+
+    window.toggleWrong = function(id) {
+      pushHistory();
+      const item = state.tasks.find(t => t.id === id);
+      if (item) {
+        item.flaggedWrong = !item.flaggedWrong;
+      }
+      render();
+    };
+
+    window.toggleMonitoring = function() {
+      pushHistory();
+      state.monitoring.keptAsNote = !state.monitoring.keptAsNote;
+      render();
+    };
+
+    document.getElementById("btnAnalyze").addEventListener("click", () => {
+      state.screen = 2;
+      render();
+    });
+
+    document.getElementById("btnBackTo1").addEventListener("click", () => {
+      state.screen = 1;
+      render();
+    });
+
+    document.getElementById("btnToPreview").addEventListener("click", () => {
+      state.editingId = null;
+      state.screen = 3;
+      render();
+    });
+
+    document.getElementById("btnBackTo2").addEventListener("click", () => {
+      state.screen = 2;
+      render();
+    });
+
+    document.getElementById("btnConfirmFinal").addEventListener("click", () => {
+      pushHistory();
+      state.confirmed = true;
+      render();
+    });
+
+    document.getElementById("btnUndo").addEventListener("click", undo);
+    document.getElementById("btnUndoScreen3").addEventListener("click", undo);
+
+    document.getElementById("btnReset").addEventListener("click", () => {
+      state = createInitialState();
+      render();
+    });
+
+    document.getElementById("btnAddManual").addEventListener("click", () => {
+      document.getElementById("mTask").value = "";
+      document.getElementById("mAssignee").value = "";
+      document.getElementById("mDeadline").value = "";
+      document.getElementById("mDep").value = "";
+      document.getElementById("manualModal").classList.remove("hidden");
+    });
+
+    document.getElementById("btnCancelManual").addEventListener("click", () => {
+      document.getElementById("manualModal").classList.add("hidden");
+    });
+
+    document.getElementById("btnSaveManual").addEventListener("click", () => {
+      const task = document.getElementById("mTask").value.trim();
+      if (!task) return;
+      pushHistory();
+      const assignee = document.getElementById("mAssignee").value.trim() || "Chưa rõ";
+      const deadline = document.getElementById("mDeadline").value.trim() || "Chưa rõ";
+      const dep = document.getElementById("mDep").value.trim();
+      const isClear = assignee !== "Chưa rõ" && deadline !== "Chưa rõ";
+
+      state.tasks.push({
+        id: "m-" + Date.now(),
+        task,
+        dependency: dep,
+        assignee,
+        deadline,
+        evidenceStatus: isClear ? "Có căn cứ" : "Chưa rõ",
+        sourceId: "Nhập thủ công",
+        decision: "accepted",
+        flaggedWrong: false,
+        wrongNote: ""
+      });
+      state.confirmed = false;
+      document.getElementById("manualModal").classList.add("hidden");
+      render();
+    });
+
+    render();
+  </script>
+</body>
+</html>
