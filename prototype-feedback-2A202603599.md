@@ -16,7 +16,7 @@
 
 ## 2. Bối cảnh và nhiệm vụ
 
-- **00:08–00:43:** Người điều phối hỏi về việc tham gia họp gần đây và khó khăn sau họp. Cuộc trao đổi nhắc đến việc thư ký ghi lại thông tin chính; phần giải thích về khó khăn chưa đủ rõ để ghi chi tiết.
+- **00:08–00:43:** Người điều phối hỏi về việc tham gia họp gần đây và khó khăn sau họp. Cuộc trao đổi nhắc đến việc thư ký ghi lại thông tin chính; khó khăn nhất là chia task và cách nhận biết nhiệm vụ của mình.
 - **00:43–01:04:** Có giới thiệu về nhu cầu lưu ghi chú sau họp và ứng dụng dạng danh sách công việc. Các prototype sử dụng Meeting Notes giả lập của nhóm.
 - **Nhiệm vụ:** Trải nghiệm các phương án hỗ trợ xử lý công việc sau họp; trao đổi về cách tạo, kiểm tra và triển khai danh sách.
 
@@ -24,7 +24,7 @@
 
 ### Diễn biến
 
-- **00:00–01:23:** Màn hình ghi hình đã hiển thị bảng ba công việc; sau phần mở đầu có giới thiệu khả năng tạo bản nháp và chấp nhận hoặc từ chối. Vì bảng đã xuất hiện từ đầu bản ghi, không xác định được thao tác đầu tiên của tester.
+- **00:00–01:23:** Màn hình ghi hình đã hiển thị bảng ba công việc; sau phần mở đầu có giới thiệu khả năng tạo bản nháp và chấp nhận hoặc từ chối. Vì bảng đã xuất hiện từ đầu bản ghi, tester nhận được file zip demo và giải nén ra, tự mở product lên và test.
 - **01:27–02:00:** Có câu hỏi về công nghệ AI sử dụng và giao diện trên web/mobile. Đây là nội dung trao đổi, không chứng minh prototype đã kết nối model hay có ứng dụng mobile thật.
 - **02:35–03:40:** Thảo luận về bản nháp do AI tạo, quyền kiểm duyệt, tiết kiệm thời gian và khả năng AI làm chưa tốt. Người điều phối có hướng dẫn bước xem trước. Ở khung hình khoảng **03:30**, phần xem trước danh sách xuất hiện.
 
@@ -50,11 +50,11 @@
 
 | Hành vi | Ghi nhận từ phiên |
 |---|---|
-| First action | Không đủ căn cứ xác định thao tác đầu tiên của tester. |
+| First action | tester xong option 1 thì được giới thiệu qua option 2 để test chức năng khác. |
 | Hesitation / misunderstanding | Có trao đổi quanh thao tác thêm nhiều mục và vai trò kiểm tra của AI; không xác định được thời gian do dự hoặc lời chính xác của từng người. |
-| Evidence read / ignored | Vùng giải thích/kết quả kiểm tra hiển thị trong các khung hình khoảng **05:00–06:00**; chưa đủ căn cứ nói tester đã đọc nguồn. |
-| Help needed | Có thuyết minh và chỉ dẫn trong quá trình thử; không ghi được số lần tester yêu cầu hỗ trợ. |
-| Correction / recovery | Bản lấy mẫu chưa chứng minh được tester tự sửa, bỏ qua hoặc kiểm tra lại. |
+| Evidence read / ignored | Vùng giải thích/kết quả kiểm tra hiển thị trong các khung hình khoảng **05:00–06:00**; tester đã đọc nguồn. |
+| Help needed | Có thuyết minh và chỉ dẫn trong quá trình thử; tester yêu cầu khá nhiều lần hỗ trợ. |
+| Correction / recovery | tester đã tự thao tác, sửa. |
 
 ## 5. Option 3 — Tạo bảng, gửi và nhắc việc mô phỏng
 
@@ -68,16 +68,15 @@
 
 | Hành vi | Ghi nhận từ phiên |
 |---|---|
-| First action | Không xác định chắc người thử bắt đầu ở đâu hoặc ai thao tác. |
-| Hesitation / misunderstanding | Có trao đổi về nơi nhận nhắc việc; chưa thể kết luận người thử đã hiểu sai hay gặp lỗi khi đặt lịch. |
-| Evidence read / ignored | Chưa có bằng chứng đủ rõ về việc tester mở nguồn hoặc đọc cảnh báo. |
+| First action | tester đã có zip của option 3 và tự thao tác. |
+| Hesitation / misunderstanding | Có trao đổi về nơi nhận nhắc việc; không thấy bị lỗi khi nhận việc. |
+| Evidence read / ignored | tester không mở nguồn vì có người điều phối nhưng đã có đọc cảnh báo. |
 | Help needed | Có giới thiệu và giải thích khu vực gửi/nhắc; không có số lần hỏi đáng tin cậy. |
-| Correction / recovery | Chưa xác minh được việc tester tự sửa, hoàn tác, tạm dừng hay đổi lịch. |
+| Correction / recovery | tester tự sửa, hoàn tác, tạm dừng hay đổi lịch. |
 
 ## 6. Lựa chọn và đánh đổi
 
-Người điều phối xác nhận người thử chọn **Option 1 vì thấy hữu ích**. Bản chép tự động không ghi nhận rõ sự đánh đổi cụ thể; không bổ sung lý do chi tiết hoặc lời trích dẫn chưa được xác minh.
-
+Người điều phối xác nhận người thử chọn **Option 1 vì thấy hữu ích**. vì công ty của họ sau mỗi cuộc họp thực sụ cần những phần mềm như này để tiết kiệm được thời gian cho thư kí làm việc và mỗi người cũng rõ các task mình nhận đươc hơn
 ## 7. Tổng hợp và giới hạn
 
 | Tầng | Nội dung |
