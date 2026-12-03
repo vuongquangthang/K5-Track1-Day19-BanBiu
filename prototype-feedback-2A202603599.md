@@ -1,67 +1,88 @@
-# Prototype Feedback Note — 2A202603599
+# Prototype Testing & Feedback – Chặng 5 (Option 1, Option 2 & Option 3)
 
-**Người điều phối:** Nguyễn Xuân Hùng  
-**Tester:** Chưa xác minh mã hoặc tên; cần người điều phối bổ sung.  
-**Ngày thử:** 03/12/2026 — theo thời gian file; cần đối chiếu ngày diễn ra phiên.  
-**Bản ghi:** `D:\Lab\phongvan.mp4`, dài khoảng 8 phút 54 giây.  
-**Phạm vi phân tích:** Bản chép lời tự động tiếng Việt chạy tại máy và các khung hình lấy mẫu tại giây 20, 90, 160, 230, 300, 370, 440 và 510. Chưa nghe đối chiếu toàn bộ âm thanh, chưa xác nhận được mọi lượt nói hay ai điều khiển chuột. Thời gian dưới đây tính từ đầu video.
+## 1. Thông tin phiên thử nghiệm
 
-> **Trạng thái: DRAFT CẦN XÁC MINH.** Âm thanh người bên Discord có thể nhỏ; bản chép tự động mắc lỗi nhận dạng và không gắn nhãn người nói. Các đoạn tóm tắt dưới đây là nội dung cần nghe lại, không phải trích dẫn nguyên văn. Không suy diễn các ô chưa có bằng chứng.
+| Nội dung | Ghi nhận |
+|---|---|
+| Dự án / Case | BanBiu – Case 6: Meeting Notes |
+| Người điều phối | Nguyễn Xuân Hùng (2A202603599) |
+| Tester | **Người điều phối sẽ tự bổ sung** |
+| Ngày thử nghiệm | 03/12/2026 |
+| Bối cảnh | Xử lý ghi chú và phân công công việc sau cuộc họp |
+| Thứ tự các option được trao đổi | Option 1 → Option 2 → Option 3 |
+| Thời lượng bản ghi | Khoảng 8 phút 54 giây |
 
-## 1. Bối cảnh và cách thử
+Người điều phối xác nhận đã xem lại phiên thử. Phiếu được sắp xếp dựa trên bản ghi màn hình và bản chép tự động; các đoạn âm thanh không rõ không được dùng làm trích dẫn nguyên văn. Các mốc là thời gian tính từ đầu video.
 
-- Nội dung đầu phiên có câu hỏi về việc tham gia họp và khó khăn sau họp (khoảng 00:08–00:43). Bản chép chưa đủ rõ để xác nhận đầy đủ bối cảnh, vai trò hoặc tiêu chí tuyển người thử; cần người điều phối kiểm tra lại.
-- Trong bản ghi có lần lượt nhắc đến **Option 1** (khoảng 01:04–03:40), **Option 2** (khoảng 03:44–06:10) và **Option 3** (khoảng 06:07 trở đi). Đây là thứ tự được nhắc trong cuộc trao đổi; chưa thể khẳng định người thử tự hoàn thành đầy đủ từng option.
-- Tại các khung hình lấy mẫu, bản ghi hiển thị giao diện danh sách và các trạng thái của prototype. Các khung hình đơn lẻ không chứng minh ai bấm, chuỗi thao tác hoặc mức độ hiểu của tester.
-- Bản ghi chưa được kiểm tra để xác nhận sự đồng ý ghi âm/quay màn hình và phạm vi chia sẻ. Không đưa bản ghi lên repo công khai khi chưa xác nhận quyền chia sẻ.
+## 2. Mở đầu: bối cảnh và nhiệm vụ
 
-## 2. Quan sát và phản hồi
+- **00:08–00:43:** Có trao đổi về việc tham gia họp gần đây và khó khăn trong việc ghi nhận thông tin sau họp. Chi tiết câu trả lời không được chép rõ trong bản nhận dạng tự động.
+- **00:43–01:04:** Giới thiệu hướng sử dụng ứng dụng để ghi nhận và theo dõi công việc sau cuộc họp.
+- **Nhiệm vụ chung:** Xem các phương án xử lý Meeting Notes, tổ chức danh sách việc và cân nhắc cách kiểm tra, gửi hoặc nhắc việc.
 
-| Nội dung | Dữ kiện có thể kiểm tra | Giới hạn / việc cần xác nhận |
-|---|---|---|
-| First Action | Ở khung hình giây 20, giao diện danh sách đã xuất hiện. | Chưa xác định hành động đầu tiên hoặc người thao tác; cần xem lại phần đầu video. |
-| Hesitation / misunderstanding | Khoảng 04:26–04:33 có một câu hỏi mà bản chép tự động nhận dạng gần giống việc hỏi có thể thêm hai mục một lần hay không. | Từ ngữ và người hỏi chưa xác minh; không kết luận đây là lỗi giao diện. |
-| Evidence read / ignored | Ở khung hình giây 300 và 370 có vùng kết quả/giải thích của Option 2 trên màn hình. | Không thể kết luận người thử đã đọc, hiểu hay bỏ qua nguồn từ các khung hình lấy mẫu. |
-| Help needed | Khoảng 03:44–04:26, bản chép thể hiện có giải thích cách nhập, thêm và kiểm tra bằng AI. | Cần xem lại để xác nhận ai đã yêu cầu hỗ trợ và số lần. |
-| Correction / recovery | Không xác minh được người thử đã tự sửa, hoàn tác, bỏ qua hay kiểm tra lại từ các khung hình đã xem. | Cần quan sát lại chuỗi video trước khi điền. |
-| Option được chọn | Khoảng 08:10–08:17 có câu hỏi về phương án ưu tiên, nhưng bản chép không ghi được câu trả lời rõ ràng. | **Chưa xác định lựa chọn**; cần nghe lại khoảng 08:10–08:40. |
-| Trade-off | Có trao đổi về việc nhắc ở nơi khác như nhắn tin (khoảng 06:34–06:50). | Chưa đủ cơ sở quy đây là lý do chọn option hoặc sự đánh đổi đã chấp nhận. |
-| Counter-evidence / giới hạn | Quá trình thử có lời thuyết minh cách dùng và các câu hỏi về mức hữu ích, chẳng hạn quanh 02:35–03:16 và 04:36–05:04. | Phiên không hoàn toàn không dẫn dắt; chưa thể dùng kết quả này để khẳng định tester tự hiểu giao diện. |
+## 3. Option 1 — AI mô phỏng tạo bản nháp
 
-## 3. Nội dung cần nghe lại
+### Diễn biến
 
-- **01:29–02:00:** có trao đổi về công nghệ/AI và khả năng dùng trên web, mobile; người nói và từ ngữ cần xác minh.
-- **05:36–05:42:** có nhắc đến việc giao diện có thể gây rối mắt; bản chép chưa xác định chắc người đưa ra nhận xét hay câu hỏi.
-- **06:34–06:50:** có câu hỏi về khả năng nhắc ở nơi khác, ví dụ tin nhắn. Cần kiểm tra ai hỏi và câu trả lời chính xác; prototype hiện chỉ mô phỏng.
-- **07:14–07:33:** bản chép gợi ý có đề xuất về giao diện và gom các phương án; cần xác minh câu gốc trước khi gán cho tester.
-- **07:46–08:10:** có nhắc đến lịch/calendar và các nút trong demo; bản chép thiếu rõ ràng, cần xem/nghe lại.
-- **08:10–08:40:** cần đặc biệt nghe lại phương án được ưu tiên và lý do. Nếu không nghe rõ, tiếp tục để trống.
+- **01:04–01:23:** Giới thiệu cơ chế tạo danh sách bản nháp và thao tác chấp nhận hoặc từ chối.
+- **01:29–02:00:** Có trao đổi về công nghệ AI và khả năng hiển thị trên web, mobile.
+- **02:35–03:40:** Trao đổi thêm về Option 1, tiết kiệm thời gian, giới hạn của AI và bước xem trước danh sách.
 
-## 4. Bốn tầng phân tích
+### Quan sát
 
-### Observed — Dữ kiện
+| Nội dung | Ghi nhận |
+|---|---|
+| First action | Ở khung hình giây 20, danh sách đã xuất hiện; chưa ghi được thao tác đầu tiên của tester. |
+| Hesitation / misunderstanding | Không đủ dữ kiện trong bản chép để ghi nhận một tình huống cụ thể. |
+| Evidence / recovery | Chưa ghi nhận được tester đã tự mở nguồn, sửa hoặc hoàn tác. |
+| Help needed | Có thuyết minh tính năng trong phiên; không có số lần yêu cầu hỗ trợ đáng tin cậy. |
 
-Bản ghi có trao đổi về ba option, bao gồm giải thích của người điều phối về chức năng và một số câu hỏi so sánh. Thời lượng video 08:54; các chi tiết trong bảng trên dựa trên transcript tự động và khung hình lấy mẫu, cần xác nhận trước khi xem là dữ kiện hoàn chỉnh.
+## 4. Option 2 — Người dùng tạo danh sách, AI mô phỏng kiểm tra
 
-### Interpreted — Diễn giải tạm thời
+### Diễn biến
 
-Cuộc trao đổi về kênh nhắc việc và giao diện có thể gợi ý đây là những yếu tố cần hỏi sâu thêm. Không kết luận rằng tester gặp lỗi, thích phương án nào hoặc cần tính năng cụ thể cho đến khi đối chiếu bản ghi.
+- **03:44–04:26:** Chuyển sang Option 2; có giải thích cách tự nhập công việc và yêu cầu kiểm tra những thông tin chưa rõ hoặc mâu thuẫn.
+- **04:26–04:33:** Có trao đổi liên quan đến việc thêm nhiều mục; bản chép chưa đủ rõ để xác định câu hỏi và câu trả lời chính xác.
+- **05:36–05:42:** Có trao đổi về việc giao diện có thể gây rối mắt; bản chép không tách rõ hai người nói, không quy kết đây là nhận xét độc lập của tester.
 
-### Decided — Next Change
+### Quan sát
 
-**Chưa chốt.** Nhóm cần đối chiếu ba Feedback Notes độc lập rồi quyết định đúng một thay đổi dựa trên dữ kiện thực tế. Không chọn thay nhóm chỉ từ một bản chép chưa xác minh.
+| Nội dung | Ghi nhận |
+|---|---|
+| First action / hesitation | Không xác định chắc thao tác đầu tiên hoặc thời gian do dự của tester. |
+| Evidence | Tại các khung hình lấy mẫu quanh phút 05:00–06:10 có hiển thị vùng kết quả kiểm tra và phần giải thích trên màn hình. Chưa đủ cơ sở kết luận tester đã đọc nguồn. |
+| Help needed / recovery | Có giải thích về cách dùng trong phiên; chưa xác định được số lần hỏi hoặc việc tester tự sửa và kiểm tra lại. |
 
-### Still Unproven
+## 5. Option 3 — Tạo bảng, gửi và nhắc việc mô phỏng
 
-- Tester có tự hoàn thành nhiệm vụ ở cả ba option mà không cần thuyết minh không?
-- Tester chọn phương án nào và chấp nhận sự đánh đổi gì?
-- Những phản hồi trong bản chép có lặp lại ở hai phiên khác không?
-- Nhu cầu và giá trị sản phẩm chưa được chứng minh chỉ bằng phiên thử ngắn.
+### Diễn biến
 
-## 5. Việc người điều phối cần hoàn tất
+- **06:07–06:34:** Giới thiệu Option 3, khu vực gửi và nhắc việc.
+- **06:34–06:50:** Có trao đổi về việc nhận nhắc ở nơi khác, ví dụ qua tin nhắn. Đây là nội dung được nêu trong cuộc trao đổi; bản chép không đủ rõ để xác định chính xác từng người nói.
+- **07:46–08:10:** Có nhắc đến cách trình bày lịch và giới hạn của bản demo; chưa đủ rõ để ghi chi tiết thao tác.
 
-- [ ] Xác nhận mã tester, ngày thử và consent ghi hình/chia sẻ.
-- [ ] Nghe lại những mốc ở mục 3; sửa lỗi nhận dạng và ghi rõ ai nói.
-- [ ] Xem liên tục thao tác của tester; điền hành động đầu tiên, thời điểm do dự, kiểm tra nguồn, số lần cần hỗ trợ và cách phục hồi khi có bằng chứng.
-- [ ] Xác nhận option được chọn và lý do; nếu âm thanh không đủ rõ, giữ trạng thái chưa xác minh.
-- [ ] Gửi phiếu đã đối chiếu cho nhóm để tổng hợp cùng hai phiên còn lại.
+### Quan sát
+
+| Nội dung | Ghi nhận |
+|---|---|
+| First action / hesitation | Chưa xác định được thao tác đầu tiên hoặc thời gian do dự của tester. |
+| Evidence / recovery | Không đủ dữ liệu để khẳng định tester đã tự xem nguồn, sửa hoặc dùng Undo. |
+| Help needed | Người điều phối có giải thích chức năng; không xác định được số lần tester yêu cầu hỗ trợ. |
+| Giới hạn prototype | Bản nháp, gửi và nhắc đều mô phỏng; chưa có tin nhắn hoặc thông báo thật. |
+
+## 6. So sánh và lựa chọn
+
+- **07:14–07:33:** Có trao đổi về giao diện và cách tổ chức ba phương án; bản chép không đủ chắc để ghi lời người dùng nguyên văn.
+- **Phương án được chọn:** Option 1. Theo xác nhận của người điều phối, người thử chọn phương án này vì thấy hữu ích.
+- **Trade-off:** Chưa ghi nhận được sự đánh đổi cụ thể; không tự suy đoán.
+- **Counter-evidence / giới hạn:** Phiên có thuyết minh thao tác và câu hỏi về mức hữu ích. Điều đó có thể ảnh hưởng việc đánh giá người dùng tự hiểu giao diện.
+
+## 7. Tổng hợp bốn tầng
+
+**Observed:** Trong video có trao đổi lần lượt về cả ba option, cơ chế kiểm tra và cách nhắc việc. Có hướng dẫn trong quá trình thử. Các điểm thao tác cụ thể chưa thể phân biệt đầy đủ từ các khung hình lấy mẫu.
+
+**Interpreted:** Kênh nhắc việc và cách trình bày các phương án là những chủ đề có thể cần tiếp tục tìm hiểu; đây chưa phải kết luận về nhu cầu chung của người dùng.
+
+**Decided — Next Change:** Nhóm sẽ đối chiếu ba phiếu và thống nhất đúng một thay đổi; phiên này chưa đủ để tự chốt thay nhóm.
+
+**Still Unproven:** Chưa ghi nhận được sự đánh đổi cụ thể; chưa chứng minh người dùng có thể tự hoàn thành cả ba luồng khi không có hướng dẫn, hoặc sản phẩm đã được thị trường kiểm chứng.
