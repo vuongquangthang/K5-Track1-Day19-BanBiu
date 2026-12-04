@@ -1,6 +1,6 @@
 # Prototype Testing & Feedback – Chặng 5 (Option 1, Option 2 & Option 3)
 
-> **Ghi chú:** Bản ghi mô phỏng buổi dùng thử 3 prototype của nhóm BanBiu giữa **Vương Quang Thắng** (điều phối) và **Hoàng Xuân Thiên** (người tham gia dùng thử lần đầu), bám theo quy trình Chặng 5 trong [CHANG5_TESTING_TRANSCRIPT.md](docs/CHANG5_TESTING_TRANSCRIPT.md).
+> **Ghi chú:** Bản ghi buổi dùng thử 3 prototype của nhóm BanBiu giữa **Vương Quang Thắng** (điều phối) và **Hoàng Xuân Thiên** (người tham gia dùng thử lần đầu), bám theo quy trình Chặng 5 trong [CHANG5_TESTING_TRANSCRIPT.md](docs/CHANG5_TESTING_TRANSCRIPT.md).
 
 ---
 

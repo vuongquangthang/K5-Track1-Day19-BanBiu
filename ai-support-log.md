@@ -17,7 +17,8 @@ Nhật ký ghi lại quá trình sử dụng công cụ AI của nhóm trong Lab
 
 ## 2. Vương Quang Thắng (`2A202603855` – Option 2)
 
-- Chưa cập nhật nhật ký cá nhân.
+- **Công cụ:** AI (Antigravity / Gemini) hỗ trợ xây dựng prototype Option 2 ([prototypes/option-2-thang](prototypes/option-2-thang/README.md)), đóng gói bản chạy độc lập [option-2.html](prototypes/option-2-thang/option-2.html), và biên tập các tài liệu thiết kế Chặng 2–5.
+- **Nguyên tắc sử dụng:** Dùng AI để hỗ trợ triển khai giao diện, kiểm thử kỹ thuật và chuẩn hóa tài liệu/kịch bản thử nghiệm. Chuyển đổi ứng dụng React/Vite sang bản [option-2.html](prototypes/option-2-thang/option-2.html) chạy trực tiếp trên trình duyệt để giảng viên và người thử dễ mở mà không cần cài đặt `npm`.
 
 ---
 

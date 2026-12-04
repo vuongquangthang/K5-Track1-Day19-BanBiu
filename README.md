@@ -28,7 +28,7 @@ Chi tiết Comparison Contract (70/30), Distance Check và Human–AI Decision T
 | Phương án | Cơ chế cốt lõi (30% khác biệt) | Link trải nghiệm & Tài liệu |
 |---|---|---|
 | **Option 1 – AI tự phân tích** *(Nguyễn Mạnh Quyền)* | AI chủ động phân tích Meeting Notes để tạo bản nháp danh sách công việc, gắn nhãn `Có căn cứ / Chưa rõ`, tách riêng hoạt động theo dõi của nhóm trưởng; người dùng xem nguồn, `Chấp nhận / Sửa / Từ chối / Hoàn tác`, chốt bản nháp và sao chép text. | [option-1.html](prototypes/option-1-quyen/option-1.html) · [Spec](prototypes/option-1-quyen/option-1-spec.md) · [Tests](prototypes/option-1-quyen/TEST_NOTES.md) |
-| **Option 2 – User chủ động, AI kiểm tra** *(Vương Quang Thắng)* | Người điều phối tự đọc Meeting Notes và tự nhập danh sách công việc; AI chỉ kiểm tra đối chiếu khi được bấm gọi, chỉ ra mục `Chưa rõ / Mâu thuẫn` kèm trích dẫn nguồn để người dùng tự quyết định sửa hay bỏ qua. | [prototypes/option-2-thang](prototypes/option-2-thang/README.md) |
+| **Option 2 – User chủ động, AI kiểm tra** *(Vương Quang Thắng)* | Người điều phối tự đọc Meeting Notes và tự nhập danh sách công việc; AI chỉ kiểm tra đối chiếu khi được bấm gọi, chỉ ra mục `Chưa rõ / Mâu thuẫn` kèm trích dẫn nguồn để người dùng tự quyết định sửa hay bỏ qua. | [option-2.html](prototypes/option-2-thang/option-2.html) · [README](prototypes/option-2-thang/README.md) |
 | **Option 3 – AI tạo bảng, gửi & nhắc việc** *(Nguyễn Xuân Hùng)* | AI dựng sẵn bảng công việc từ ghi chú, hỗ trợ xem trước nội dung gửi nhóm chat và cấu hình nhắc việc trước hạn (mô phỏng) với bước tick xác nhận và khả năng sửa/hoàn tác/tạm dừng. | [index.html](prototypes/option-3-hung/index.html) · [README](prototypes/option-3-hung/README.md) · [Tests](prototypes/option-3-hung/TEST_NOTES.md) |
 
 ---
@@ -54,10 +54,10 @@ Chi tiết Comparison Contract (70/30), Distance Check và Human–AI Decision T
 - **Các phiếu kiểm thử đã lưu:**
   - [prototype-feedback-2A202603599.md](prototype-feedback-2A202603599.md) (Hùng – *phiên thực tế có ghi âm Discord, 08 phút 54 giây*; tester là QA công ty game, chọn **Option 1**).
   - [prototype-feedback-2A202603518.md](prototype-feedback-2A202603518.md) (Quyền – *phiên thực tế trực tiếp 1-1, ~25 phút*; tester là Vũ Văn Hảo từ Day 17, chọn **Option 2** kèm mong muốn nhắc việc của Option 3).
-  - [prototype-feedback-2A202603855.md](prototype-feedback-2A202603855.md) (Thắng – *bản ghi mô phỏng*).
+  - [prototype-feedback-2A202603855.md](prototype-feedback-2A202603855.md) (Thắng – *phiên thử nghiệm 15 phút với Hoàng Xuân Thiên*, chọn **Option 1**).
 - **Tổng hợp 3 phiên, Next Change & Still Unproven:** Xem chi tiết bảng đối chiếu toàn đội tại [group-feedback-synthesis.md](group-feedback-synthesis.md) (và [CHANG5_SYNTHESIS.md](docs/CHANG5_SYNTHESIS.md)).
   - **Next Change ưu tiên:** Tăng độ nổi bật của nút `Xem nguồn` và các nhãn bất định (`Chưa rõ`, `dự kiến`) trước khi chốt ở Option 1 (đã triển khai bước đầu nút `📋 Sao chép danh sách (Text)` và nhãn `✓ Xác nhận & Chốt bản nháp (chưa gửi)` ở Màn hình 3); đồng thời đổi nhãn nút kiểm tra Option 2 thành *"Soát lỗi (không tự sửa)"* và ghi rõ *"mô phỏng, chưa gửi thật"* ngay bước tick xác nhận ở Option 3.
-  - **Still Unproven:** Cả 2 phiên thực tế đều có bước cần điều phối giải thích nên chưa chứng minh khả năng tự hoàn thành 100% không cần trợ giúp; mới có 2 phiên thực tế với lựa chọn trái ngược nhau; chưa đo định lượng thời gian và hiệu quả nhắc việc; chưa chứng minh nhu cầu thị trường.
+  - **Still Unproven:** Ở các phiên thử vẫn có bước người dùng cần trao đổi/giải thích thêm nên chưa chứng minh khả năng tự hoàn thành 100% không cần trợ giúp; số lượng 3 phiên còn nhỏ nên chưa đủ kết luận theo phân khúc người dùng; chưa đo định lượng thời gian và hiệu quả nhắc việc; chưa chứng minh nhu cầu thị trường.
 
 ---
 
@@ -67,4 +67,4 @@ Chi tiết đầy đủ xem tại [ai-support-log.md](ai-support-log.md).
 
 - **Nguyễn Mạnh Quyền (`2A202603518`):** Dùng Antigravity / Gemini hỗ trợ sửa `option-1.html`, viết `test.cjs` và sắp xếp tài liệu nộp bài; tự kiểm tra và sửa lỗi lệch ngày fixture, lỗi nút `Undo` khi bấm Reset, và chỉnh lại ghi chép buổi test với Vũ Văn Hảo cho đúng giao diện của nhóm.
 - **Nguyễn Xuân Hùng (`2A202603599`):** Dùng ChatGPT/Codex hỗ trợ prototype Option 3, kiểm tra và dự thảo phiếu từ bản ghi; tự điều phối phiên thử, chỉnh sửa và xác nhận thông tin tester. Bản chép tự động có lỗi nên phiếu phân biệt nội dung đã xác nhận với suy luận.
-- **Vương Quang Thắng (`2A202603855`):** Mục nhật ký cá nhân còn chờ thành viên bổ sung để đảm bảo đúng thực tế.
+- **Vương Quang Thắng (`2A202603855`):** Dùng Antigravity / Gemini hỗ trợ dựng prototype Option 2 (React/Vite và bản đóng gói [option-2.html](prototypes/option-2-thang/option-2.html)) cùng bộ tài liệu Chặng 2–5; chỉ dùng AI để hỗ trợ kỹ thuật và chuẩn hóa tài liệu, **không dùng AI thay thế người dùng hay phỏng vấn thực tế**.

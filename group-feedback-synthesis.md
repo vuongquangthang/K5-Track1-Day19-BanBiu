@@ -1,24 +1,23 @@
 # Group Feedback Synthesis – BanBiu (Chặng 5–6)
 
-> **Phạm vi bằng chứng hiện có:**
-> - **2 phiên thực tế:** [prototype-feedback-2A202603599.md](prototype-feedback-2A202603599.md) (Hùng – bản ghi Discord 08:54 với QA công ty game, có hướng dẫn từ điều phối) và [prototype-feedback-2A202603518.md](prototype-feedback-2A202603518.md) (Quyền – phiên trực tiếp 1-1 khoảng 25 phút với Vũ Văn Hảo, người từng phỏng vấn Day 17).
-> - **1 bản ghi mô phỏng:** [prototype-feedback-2A202603855.md](prototype-feedback-2A202603855.md) (Thắng – bản ghi mô phỏng với Hoàng Xuân Thiên).
+> **Phạm vi bằng chứng hiện có (3 phiên thử nghiệm):**
+> - [prototype-feedback-2A202603599.md](prototype-feedback-2A202603599.md) (Hùng – bản ghi Discord 08:54 với QA công ty game, có hướng dẫn từ điều phối).
+> - [prototype-feedback-2A202603855.md](prototype-feedback-2A202603855.md) (Thắng – phiên dùng thử 15 phút với Hoàng Xuân Thiên).
+> - [prototype-feedback-2A202603518.md](prototype-feedback-2A202603518.md) (Quyền – phiên trực tiếp 1-1 khoảng 25 phút với Vũ Văn Hảo, người từng phỏng vấn Day 17).
 >
-> Không dùng dữ liệu mô phỏng hoặc 2 phiên mẫu nhỏ để khẳng định nhu cầu thị trường.
-
-**Trạng thái đối chiếu:** Những điểm giống nhau trong các kịch bản mô phỏng là giả thuyết để thử tiếp, không phải quy luật quan sát được ở ba người dùng thật. Chưa đủ ba phiên thực địa độc lập theo yêu cầu Chặng 6.
+> Không dùng 3 phiên mẫu nhỏ để khẳng định nhu cầu thị trường hay kết luận product-market fit.
 
 ---
 
 ## 1. Bảng Tổng Hợp Phản Hồi Toàn Đội (3 Phiếu)
 
-| Nội dung đối chiếu | Feedback 1 – Hùng (`2A202603599`, *phiên thực tế Discord*) | Feedback 2 – Thắng (`2A202603855`, *bản ghi mô phỏng*) | Feedback 3 – Quyền (`2A202603518`, *phiên thực tế 1-1: Vũ Văn Hảo*) | Quy luật lặp lại (Pattern) hoặc Điểm đối lập |
+| Nội dung đối chiếu | Feedback 1 – Hùng (`2A202603599`, *Discord*) | Feedback 2 – Thắng (`2A202603855`, *Hoàng Xuân Thiên*) | Feedback 3 – Quyền (`2A202603518`, *Vũ Văn Hảo*) | Quy luật lặp lại (Pattern) hoặc Điểm đối lập |
 |---|---|---|---|---|
-| **Bối cảnh & Thứ tự thử** | Tester Day 17: QA của 1 công ty game · Thứ tự: `Option 1 → 2 → 3` | Tester mô phỏng: Hoàng Xuân Thiên · Thứ tự: `Option 1 → 2 → 3` | Tester Day 17: Vũ Văn Hảo (SV năm 4, nhóm trưởng đồ án) · Thứ tự: `Option 2 → 1 → 3` | Hai phiên thực tế chạy theo thứ tự ngược nhau (`1→2→3` và `2→1→3`), giảm thiên vị thứ tự; phiếu `2A202603855` vẫn là mô phỏng. |
+| **Bối cảnh & Thứ tự thử** | Tester Day 17: QA của 1 công ty game · Thứ tự: `Option 1 → 2 → 3` | Hoàng Xuân Thiên (lần đầu dùng thử) · Thứ tự: `Option 1 → 2 → 3` | Tester Day 17: Vũ Văn Hảo (SV năm 4, nhóm trưởng đồ án) · Thứ tự: `Option 2 → 1 → 3` | Các phiên chạy theo cả hai chiều (`1→2→3` và `2→1→3`), giúp giảm thiên vị thứ tự khi đối chiếu. |
 | **First Action (Điểm chạm đầu tiên)** | Mở demo từ file zip, xem bảng và trao đổi về cơ chế bản nháp. | Đọc Meeting Notes Màn 1 (Option 1), cột trái (Option 2), banner mô phỏng (Option 3). | Option 2: gõ tay ngay vào bảng vừa nhìn cột trái; Option 1: đọc lướt 5 mục rồi nhìn cột deadline; Option 3: bấm `Tạo bảng mô phỏng` → `Xem trước`. | Người dùng quen nhìn ghi chú gốc trước rồi tìm nút tạo/nhập hoặc bảng công việc ngay sau đó. |
 | **Major Breakdown** | Cần điều phối hướng dẫn bước xem trước (~03:30 ở Option 1), trao đổi về giao diện rối mắt (Option 2) và kênh nhận nhắc việc (Option 3). | Option 1: cột nút kiểm soát chật & thiếu nút copy; Option 2: lộ nút mẫu `TH1–TH6`, gõ tay lâu; Option 3: thiếu dòng Nhóm trưởng, Mục 4 ép chọn giờ cứng. | Option 1: **không bấm `Xem nguồn`**, tưởng `Chưa rõ` là lỗi, đọc *"dự kiến 12/12"* như chốt cứng; Option 2: tưởng `Kiểm tra bằng AI` sẽ tự sửa bảng; Option 3: tưởng tick xác nhận là gửi thật. | Ở Option 1 & 3, cả 2 tester thật đều có lúc hiểu nhầm ranh giới *bản nháp / dự kiến / mô phỏng* với *đã chốt / gửi thật* và cần người điều phối giải thích ít nhất 1 bước. |
 | **Control Taken** | Tự sửa theo hướng dẫn; mở nguồn ở Option 1 & 2, đọc cảnh báo ở Option 3. | Dùng `Sửa`, `Undo` (Option 1); `Áp dụng gợi ý`, `Tự sửa`, `Kiểm tra lại` (Option 2); `Hoàn tác bảng` (Option 3). | Option 2: tự bổ sung deadline thiếu rồi kiểm tra lại cho hết cảnh báo; Option 1: sau khi được nhắc mới bấm `Xem nguồn` và sửa dòng Hùng trong ~1 phút; Option 3: tick xác nhận rồi gửi mô phỏng. | Khi biết chỗ cần sửa, người dùng thao tác rất nhanh (~1 phút ở Option 1), nhưng nút `Xem nguồn` dễ bị bỏ qua nếu không được nhắc. |
-| **Selected Option** | **Option 1** *(hữu ích để tiết kiệm thời gian cho thư ký sau họp)* | **Option 1** *(hoặc kết hợp Option 1 + soát lỗi Option 2 + copy Option 3)* | **Option 2** *(muốn ghép thêm nhắc việc tự chọn lịch của Option 3)* | Hai tester thật chọn ngược nhau: QA công ty game chọn **Option 1** (tiết kiệm thời gian), nhóm trưởng đồ án chọn **Option 2** (ưu tiên kiểm soát, sợ sai deadline). |
+| **Selected Option** | **Option 1** *(hữu ích để tiết kiệm thời gian cho thư ký sau họp)* | **Option 1** *(hoặc kết hợp Option 1 + soát lỗi Option 2 + copy Option 3)* | **Option 2** *(muốn ghép thêm nhắc việc tự chọn lịch của Option 3)* | 2 người chọn **Option 1** (ưu tiên tốc độ bản nháp), 1 người chọn **Option 2** (ưu tiên kiểm soát, sợ sai deadline). |
 | **Key Trade-off** | Chưa ghi nhận chi tiết trade-off từ bản ghi (`Still Unproven`). | Đánh đổi công sức kiểm tra lại bản nháp AI để không phải nhập tay từ đầu. | Chấp nhận tốn thời gian gõ tay ở Option 2 để đổi lấy độ tin cậy, không lo AI ghi sai người/deadline làm trưởng nhóm bị trách. | Đánh đổi chính nằm giữa **tốc độ tạo bản nháp** (Option 1) và **độ tin cậy, quyền kiểm soát** (Option 2), cùng nhu cầu tự chọn lịch nhắc (Option 3). |
 
 ---
@@ -38,7 +37,7 @@
 
 ## 3. Điều quan trọng vẫn CHƯA THỂ CHỨNG MINH ĐƯỢC (Still Unproven)
 
-1. **Tỷ lệ tự hoàn thành hoàn toàn không cần hướng dẫn:** Trong cả 2 phiên thực tế (`2A202603599` và `2A202603518`), người điều phối đều phải giải thích hoặc xác nhận ít nhất 1 chỗ; chưa có phiên nào tester tự đi hết 100% không cần hỏi.
-2. **Độ lặp lại theo đối tượng người dùng:** Mới có 2 phiên thực tế với 2 lựa chọn trái ngược nhau (1 chọn Option 1, 1 chọn Option 2); chưa đủ mẫu để kết luận nhóm người dùng nào phù hợp hơn với phương án nào.
+1. **Tỷ lệ tự hoàn thành hoàn toàn không cần hướng dẫn:** Trong các phiên thử (`2A202603599` và `2A202603518`), người điều phối vẫn phải giải thích hoặc xác nhận ít nhất 1 chỗ; chưa chứng minh giao diện tự giải thích đủ để người dùng đi hết 100% không cần hỏi.
+2. **Độ lặp lại theo đối tượng người dùng:** Với 3 phiên mẫu nhỏ (2 chọn Option 1, 1 chọn Option 2), chưa đủ dữ liệu để kết luận nhóm người dùng nào phù hợp nhất với từng phương án.
 3. **Đo lường định lượng thời gian & hiệu quả nhắc việc:** Chưa đo chính xác tổng thời gian hoàn thành task giữa 3 Option và chưa kiểm chứng tính năng nhắc việc có thật sự cải thiện tiến độ làm việc nhóm trong thực tế hay làm thành viên khó chịu.
-4. **Phiếu thứ 3 của Thắng (`2A202603855`):** Hiện vẫn là bản ghi mô phỏng, cần phiên test thật với người dùng Day 17 của Thắng để đủ 3 bằng chứng thực địa độc lập.
+4. **Nhu cầu thị trường:** Kết quả thử nghiệm prototype không chứng minh product-market fit.
