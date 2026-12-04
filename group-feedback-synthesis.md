@@ -1,38 +1,42 @@
 # Group Feedback Synthesis – BanBiu (Chặng 5–6)
 
-> **Lưu ý tính hợp lệ của bằng chứng:** Trong 3 phiếu hiện có của nhóm, phiếu của **Nguyễn Xuân Hùng (`2A202603599`)** dựa trên bản ghi buổi trao đổi thực tế qua Discord (08 phút 54 giây, có sự hướng dẫn của điều phối); hai phiếu của **Vương Quang Thắng (`2A202603855`)** và **Nguyễn Mạnh Quyền (`2A202603518`)** là **bản ghi mô phỏng**. Mọi nhận định dưới đây tách bạch dữ kiện thực tế với quan sát mô phỏng và không dùng để khẳng định nhu cầu thị trường.
+> **Phạm vi bằng chứng hiện có:**
+> - **2 phiên thực tế:** [prototype-feedback-2A202603599.md](prototype-feedback-2A202603599.md) (Hùng – bản ghi Discord 08:54 với QA công ty game, có hướng dẫn từ điều phối) và [prototype-feedback-2A202603518.md](prototype-feedback-2A202603518.md) (Quyền – phiên trực tiếp 1-1 khoảng 25 phút với Vũ Văn Hảo, người từng phỏng vấn Day 17).
+> - **1 bản ghi mô phỏng:** [prototype-feedback-2A202603855.md](prototype-feedback-2A202603855.md) (Thắng – bản ghi mô phỏng với Hoàng Xuân Thiên).
+>
+> Không dùng dữ liệu mô phỏng hoặc 2 phiên mẫu nhỏ để khẳng định nhu cầu thị trường.
 
 ---
 
 ## 1. Bảng Tổng Hợp Phản Hồi Toàn Đội (3 Phiếu)
 
-| Nội dung đối chiếu | Feedback 1 – Hùng (`2A202603599`, *phiên thực tế Discord*) | Feedback 2 – Thắng (`2A202603855`, *bản ghi mô phỏng*) | Feedback 3 – Quyền (`2A202603518`, *bản ghi mô phỏng*) | Quy luật lặp lại (Pattern) hoặc Điểm đối lập |
+| Nội dung đối chiếu | Feedback 1 – Hùng (`2A202603599`, *phiên thực tế Discord*) | Feedback 2 – Thắng (`2A202603855`, *bản ghi mô phỏng*) | Feedback 3 – Quyền (`2A202603518`, *phiên thực tế 1-1: Vũ Văn Hảo*) | Quy luật lặp lại (Pattern) hoặc Điểm đối lập |
 |---|---|---|---|---|
-| **Nguồn & Thứ tự thử** | Tester: QA của 1 công ty game · Thứ tự: `1 → 2 → 3` (có điều phối hướng dẫn) | Tester mô phỏng: Hoàng Xuân Thiên · Thứ tự: `1 → 2 → 3` | Tester mô phỏng: `P01` (Minh Anh) · Thứ tự: `2 → 3 → 1` | Thứ tự đảo giúp giảm thiên vị; chỉ `2A202603599` là ghi âm thực tế. |
-| **First Action (Điểm chạm đầu tiên)** | Mở demo từ file zip, xem bảng và trao đổi về cơ chế bản nháp. | Đọc Meeting Notes Màn 1 (Option 1), cột trái (Option 2), banner mô phỏng (Option 3). | Đọc cột `Meeting Notes gốc` (Option 2), banner mô phỏng (Option 3), Meeting Notes Màn 1 (Option 1). | Cả 3 đều bắt đầu từ khung Meeting Notes gốc hoặc thông báo bối cảnh trên cùng trước khi thao tác. |
-| **Major Breakdown (Điểm tắc nghẽn lớn nhất)** | Cần điều phối hướng dẫn bước xem trước (~03:30 ở Option 1), trao đổi về giao diện rối mắt (Option 2) và nơi nhận nhắc việc (Option 3). | Option 1: cột nút kiểm soát chật & thiếu nút copy; Option 2: lộ nút mẫu `TH1–TH6`, gõ tay lâu, thiếu Undo xóa; Option 3: thiếu dòng Nhóm trưởng, Mục 4 ép chọn giờ cứng. | Option 1: cụm 4 nút cột `Kiểm soát` xếp sát nhau (~4 giây do dự), thiếu nút copy ở Màn 3; Option 2: mất nhiều thời gian gõ tay, cảnh báo `10/12` gây bất ngờ; Option 3: ngập ngừng ~5 giây ở nút gửi mô phỏng. | Điểm nghẽn lặp lại: ranh giới "chốt xong có gửi thật không?" (Option 1 & 3), thiếu đầu ra `Sao chép danh sách` sau chốt (Option 1 & 2), và tải thao tác khi nhập tay (Option 2). |
-| **Control Taken (Cách lấy lại quyền kiểm soát)** | Tự sửa theo hướng dẫn; mở nguồn ở Option 1 & 2, đọc cảnh báo ở Option 3. | Dùng `Sửa`, `Undo` (Option 1); `Áp dụng gợi ý`, `Tự sửa`, `Kiểm tra lại` (Option 2); `Hoàn tác bảng` (Option 3). | Dùng `Xem nguồn (Đoạn 3, Đoạn 5)`, `✎ Sửa`, `Undo` (Option 1); `Áp dụng gợi ý` (Option 2); `Hoàn tác thay đổi bảng` (Option 3). | Nút `Xem nguồn` và `Sửa / Hoàn tác` được dùng nhiều nhất ở các mục `Chưa rõ`; các mục `Có căn cứ` dễ bị tin mặc định mà không mở nguồn. |
-| **Selected Option (Phương án được chọn)** | **Option 1** *(tester đánh giá hữu ích cho thư ký sau họp)* | **Option 1** (hoặc kết hợp nền Option 1 + bắt lỗi Option 2 + preview copy Option 3) | **Option 1** (kèm mong muốn có nút copy/preview như Option 3) | Option 1 được ưu tiên ở khâu khởi tạo bản nháp nhanh, nhưng đều muốn kết hợp cơ chế kiểm chứng & đầu ra copy dễ gửi nhóm. |
-| **Key Trade-off (Sự đánh đổi then chốt)** | Chưa ghi nhận được sự đánh đổi cụ thể từ bản ghi (`Still Unproven`). | Chấp nhận phải tự đọc kỹ và bấm `Xem nguồn` kiểm tra từng dòng bản nháp AI thay vì gõ tay toàn bộ từ đầu. | Chấp nhận mất 1–2 phút rà soát, bấm `Xem nguồn` và sửa lại các dòng `Chưa rõ` trước khi chốt. | **Đánh đổi cốt lõi:** Đổi sự tiện lợi tạo bản nháp nhanh lấy trách nhiệm tự rà soát nguồn để tránh AI sót ý hoặc sai ngữ cảnh. |
+| **Bối cảnh & Thứ tự thử** | Tester: QA của 1 công ty game · Thứ tự: `Option 1 → 2 → 3` | Tester mô phỏng: Hoàng Xuân Thiên · Thứ tự: `Option 1 → 2 → 3` | Tester Day 17: Vũ Văn Hảo (SV năm 4, nhóm trưởng đồ án) · Thứ tự: `Option 2 → 1 → 3` | Hai phiên thực tế chạy theo thứ tự ngược nhau (`1→2→3` và `2→1→3`), giảm thiên vị thứ tự. |
+| **First Action (Điểm chạm đầu tiên)** | Mở demo từ file zip, xem bảng và trao đổi về cơ chế bản nháp. | Đọc Meeting Notes Màn 1 (Option 1), cột trái (Option 2), banner mô phỏng (Option 3). | Option 2: gõ tay ngay vào bảng vừa nhìn cột trái; Option 1: đọc lướt 5 mục rồi nhìn cột deadline; Option 3: bấm `Tạo bảng mô phỏng` → `Xem trước`. | Người dùng quen nhìn ghi chú gốc trước rồi tìm nút tạo/nhập hoặc bảng công việc ngay sau đó. |
+| **Major Breakdown (Điểm tắc nghẽn lớn nhất)** | Cần điều phối hướng dẫn bước xem trước (~03:30 ở Option 1), trao đổi về giao diện rối mắt (Option 2) và kênh nhận nhắc việc (Option 3). | Option 1: cột nút kiểm soát chật & thiếu nút copy; Option 2: lộ nút mẫu `TH1–TH6`, gõ tay lâu; Option 3: thiếu dòng Nhóm trưởng, Mục 4 ép chọn giờ cứng. | Option 1: **không bấm `Xem nguồn`**, tưởng `Chưa rõ` là lỗi, đọc *"dự kiến 12/12"* như chốt cứng; Option 2: tưởng `Kiểm tra bằng AI` sẽ tự sửa bảng; Option 3: tưởng tick xác nhận là gửi thật. | **Quy luật lặp lại rõ rệt:** Ở Option 1 & 3, người dùng dễ hiểu nhầm ranh giới *bản nháp/dự kiến/mô phỏng* với *đã chốt/gửi thật*, và cả 2 phiên thực tế đều cần người điều phối giải thích ở ít nhất 1 bước. |
+| **Control Taken (Cách lấy lại quyền kiểm soát)** | Tự sửa theo hướng dẫn; mở nguồn ở Option 1 & 2, đọc cảnh báo ở Option 3. | Dùng `Sửa`, `Undo` (Option 1); `Áp dụng gợi ý`, `Tự sửa`, `Kiểm tra lại` (Option 2); `Hoàn tác bảng` (Option 3). | Option 2: tự bổ sung deadline thiếu rồi kiểm tra lại cho hết cảnh báo; Option 1: sau khi được nhắc mới bấm `Xem nguồn` và sửa dòng Hùng trong ~1 phút; Option 3: tick xác nhận rồi gửi mô phỏng. | Khi nhận biết được vấn đề, người dùng sửa lại rất nhanh (chỉ ~1 phút ở Option 1), nhưng điểm nghẽn nằm ở chỗ **họ có phát hiện cần kiểm tra hay không** (nút `Xem nguồn` dễ bị bỏ qua). |
+| **Selected Option (Phương án được chọn)** | **Option 1** *(hữu ích để tiết kiệm thời gian cho thư ký sau họp)* | **Option 1** *(hoặc kết hợp Option 1 + soát lỗi Option 2 + copy Option 3)* | **Option 2** *(muốn ghép thêm tính năng nhắc việc có kiểm soát của Option 3)* | **Điểm đối lập có giá trị:** QA công ty game ưu tiên **Option 1** (tiết kiệm thời gian), còn nhóm trưởng đồ án chọn **Option 2** (ưu tiên kiểm soát & sợ gửi sai deadline) — dù thực tế sửa ở Option 1 chỉ mất ~1 phút. |
+| **Key Trade-off (Sự đánh đổi then chốt)** | Chưa ghi nhận chi tiết trade-off từ bản ghi (`Still Unproven`). | Đánh đổi công sức kiểm tra lại bản nháp AI để không phải nhập tay từ đầu. | Chấp nhận tốn thời gian gõ tay ở Option 2 để đổi lấy độ tin cậy, không lo AI ghi sai người/deadline làm trưởng nhóm bị trách. | **Trục đánh đổi cốt lõi:** *Tốc độ bản nháp (Option 1)* vs. *Độ tin cậy & quyền kiểm soát (Option 2)*, cộng thêm nhu cầu *nhắc việc có kiểm soát lịch (Option 3)*. |
 
 ---
 
 ## 2. Quyết định hành động tiếp theo (Decided – One Next Change)
 
-- **Đúng MỘT Next Change ưu tiên nhóm thống nhất & đã triển khai trên Option 1:**
-  > **Chuẩn hóa đầu ra ở bước cuối và làm rõ ranh giới mô phỏng ở Màn hình 3 của Option 1:** Bổ sung nút **`📋 Sao chép danh sách (Text)`** để người dùng tự copy kết quả sang nhóm chat quen dùng, đồng thời đổi nhãn nút chốt thành **`✓ Xác nhận & Chốt bản nháp (chưa gửi)`** (kèm đồng bộ bộ 5 fixture chuẩn và hỗ trợ `Xem nguồn` đa đoạn `Đoạn 3, Đoạn 5` cho nhiệm vụ của Hùng).
-- **Dữ kiện dẫn dắt quyết định:**
-  1. Trong phiên thực tế (`2A202603599`), tester ưu tiên **Option 1** để hỗ trợ thư ký tổng hợp nhanh task sau họp, nhưng cần điều phối hướng dẫn tới bước xem trước (~03:30) và đặt câu hỏi về cách chia task cho từng người.
-  2. Trong đối chiếu giao diện cả 3 phương án (và 2 bản mô phỏng `2A202603855`, `2A202603518`), người dùng ở Option 1 & 2 bị hụt ở bước cuối khi muốn copy danh sách gửi nhóm, còn ở Option 1 & 3 dễ phân vân nút xác nhận có tự gửi tin nhắn thật hay không.
-- **Trạng thái thực thi:** Đã cập nhật vào [option-1.html](prototypes/option-1-quyen/option-1.html), [option-1-spec.md](prototypes/option-1-quyen/option-1-spec.md) và kiểm chứng bằng script tự động [test.cjs](prototypes/option-1-quyen/test.cjs) (`PASS`).
+- **Đúng MỘT Next Change ưu tiên nhóm chốt cho vòng tiếp theo:**
+  > **Tăng độ nổi bật của bằng chứng & nhãn bất định trước khi xác nhận (trọng tâm vào Option 1 và ranh giới mô phỏng):**
+  > 1. Trên giao diện AI tạo bản nháp (**Option 1**): làm nổi nút **`Xem nguồn`** và các trạng thái **`Chưa rõ` / `dự kiến`** để người dùng không đọc lướt thành deadline đã chốt và chủ động đối chiếu nguồn trước khi duyệt; đồng thời tách rõ bước xuất kết quả ở Màn hình 3 (*đã triển khai bước đầu nút `📋 Sao chép danh sách (Text)` và nhãn `✓ Xác nhận & Chốt bản nháp (chưa gửi)`*).
+  > 2. Ở mức đối chiếu 3 Option: đổi nhãn `Kiểm tra bằng AI` (Option 2) thành `"Soát lỗi (không tự sửa)"` và ghi rõ *"mô phỏng, chưa gửi thật"* ngay tại ô tick xác nhận của Option 3.
+
+- **Dữ kiện thực tế dẫn dắt quyết định này:**
+  - Ở phiên thực tế của Quyền (`2A202603518`), tester **Vũ Văn Hảo** bỏ qua hoàn toàn nút `Xem nguồn`, đọc nhầm *"12/12 (dự kiến)"* là deadline cứng, tưởng `Chưa rõ` là lỗi, và nói thẳng không dám dùng Option 1 gửi ngay vì *"lỡ nó ghi sai deadline thì mình bị trách"*; ở Option 3 cũng nhầm bước tick xác nhận là gửi thật.
+  - Ở phiên thực tế của Hùng (`2A202603599`), tester ưu tiên tốc độ của Option 1 nhưng vẫn cần người điều phối hướng dẫn tới bước xem trước (~03:30).
 
 ---
 
 ## 3. Điều quan trọng vẫn CHƯA THỂ CHỨNG MINH ĐƯỢC (Still Unproven)
 
-1. **Khả năng tự hoàn thành không cần hướng dẫn:** Trong phiên thực tế duy nhất (`2A202603599`), người điều phối có thuyết minh và hướng dẫn thao tác nên chưa chứng minh được người dùng lạ hoàn toàn có thể tự đi hết 3 Option trong 3–4 phút/Option mà không hỏi.
-2. **Mức độ chấp nhận đánh đổi trên người dùng thật:** Chưa thu thập đủ dữ liệu trade-off từ 3 phiên người dùng thật độc lập (hiện mới có 1 phiên ghi âm thực tế chưa khai thác hết phần đánh đổi, 2 phiếu còn lại là mô phỏng).
-3. **Thói quen kiểm chứng nguồn:** Chưa đo được tỷ lệ người dùng thật sẽ bấm `Xem nguồn` với các dòng `Có căn cứ` hay bỏ qua hoàn toàn khi làm việc nhanh.
-4. **Giá trị thị trường (Product–Market Fit):** Các thử nghiệm prototype với 5 ghi chú giả lập không chứng minh sản phẩm sẵn sàng thương mại hóa.
-
-*(Xem thêm bản tổng hợp chi tiết 4 tầng trong [docs/CHANG5_SYNTHESIS.md](docs/CHANG5_SYNTHESIS.md).)*
+1. **Tỷ lệ tự hoàn thành hoàn toàn không cần hướng dẫn:** Trong cả 2 phiên thực tế (`2A202603599` và `2A202603518`), người điều phối đều phải giải thích hoặc xác nhận ít nhất 1 chỗ; chưa có phiên nào tester tự đi hết 100% không cần hỏi.
+2. **Độ lặp lại theo đối tượng người dùng:** Mới có 2 phiên thực tế với 2 lựa chọn trái ngược nhau (1 chọn Option 1, 1 chọn Option 2); chưa đủ mẫu để kết luận nhóm người dùng nào phù hợp hơn với phương án nào.
+3. **Đo lường định lượng thời gian & hiệu quả nhắc việc:** Chưa đo chính xác tổng thời gian hoàn thành task giữa 3 Option và chưa kiểm chứng tính năng nhắc việc có thật sự cải thiện tiến độ làm việc nhóm trong thực tế hay làm thành viên khó chịu.
+4. **Phiếu thứ 3 của Thắng (`2A202603855`):** Hiện vẫn là bản ghi mô phỏng, cần phiên test thật với người dùng Day 17 của Thắng để đủ 3 bằng chứng thực địa độc lập.

@@ -52,12 +52,12 @@ Chi tiết Comparison Contract (70/30), Distance Check và Human–AI Decision T
 ## 5. Dữ liệu kiểm thử & Bài học
 
 - **Các phiếu kiểm thử đã lưu:**
-  - [prototype-feedback-2A202603599.md](prototype-feedback-2A202603599.md) (Hùng – *phiên thực tế có ghi âm Discord, 08 phút 54 giây*; có hướng dẫn bước xem trước từ điều phối).
+  - [prototype-feedback-2A202603599.md](prototype-feedback-2A202603599.md) (Hùng – *phiên thực tế có ghi âm Discord, 08 phút 54 giây*; tester là QA công ty game, chọn **Option 1**).
+  - [prototype-feedback-2A202603518.md](prototype-feedback-2A202603518.md) (Quyền – *phiên thực tế trực tiếp 1-1, ~25 phút*; tester là Vũ Văn Hảo từ Day 17, chọn **Option 2** kèm mong muốn nhắc việc của Option 3).
   - [prototype-feedback-2A202603855.md](prototype-feedback-2A202603855.md) (Thắng – *bản ghi mô phỏng*).
-  - [prototype-feedback-2A202603518.md](prototype-feedback-2A202603518.md) (Quyền – *bản ghi mô phỏng*).
 - **Tổng hợp 3 phiên, Next Change & Still Unproven:** Xem chi tiết bảng đối chiếu toàn đội tại [group-feedback-synthesis.md](group-feedback-synthesis.md) (và [CHANG5_SYNTHESIS.md](docs/CHANG5_SYNTHESIS.md)).
-  - **Next Change đã chốt & thực hiện:** Thêm nút **`📋 Sao chép danh sách (Text)`** ở Màn hình 3 của Option 1 và làm rõ nhãn **`✓ Xác nhận & Chốt bản nháp (chưa gửi)`** để tách bạch ranh giới bản nháp với việc gửi tin nhắn thật.
-  - **Still Unproven:** Chưa chứng minh được khả năng tự hoàn thành 100% không cần hướng dẫn trên nhiều tester thật độc lập, chưa đủ dữ liệu định lượng về sự đánh đổi giữa kiểm soát và tự động hóa, và không dùng kết quả prototype để khẳng định nhu cầu thị trường.
+  - **Next Change ưu tiên:** Tăng độ nổi bật của nút `Xem nguồn` và các nhãn bất định (`Chưa rõ`, `dự kiến`) trước khi chốt ở Option 1 (đã triển khai bước đầu nút `📋 Sao chép danh sách (Text)` và nhãn `✓ Xác nhận & Chốt bản nháp (chưa gửi)` ở Màn hình 3); đồng thời đổi nhãn nút kiểm tra Option 2 thành *"Soát lỗi (không tự sửa)"* và ghi rõ *"mô phỏng, chưa gửi thật"* ngay bước tick xác nhận ở Option 3.
+  - **Still Unproven:** Cả 2 phiên thực tế đều có bước cần điều phối giải thích nên chưa chứng minh khả năng tự hoàn thành 100% không cần trợ giúp; mới có 2 phiên thực tế với lựa chọn trái ngược nhau; chưa đo định lượng thời gian và hiệu quả nhắc việc; chưa chứng minh nhu cầu thị trường.
 
 ---
 
