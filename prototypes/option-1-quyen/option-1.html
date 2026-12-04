@@ -449,15 +449,20 @@
         <div id="feedbackSummaryBox" class="notice" style="margin-bottom: 16px;"></div>
 
         <div id="confirmedBanner" class="notice ok hidden">
-          <strong>Đã xác nhận danh sách công việc (mô phỏng Option 1).</strong> Danh sách đã sẵn sàng để chia sẻ cho nhóm. Bạn có thể bấm <em>Hoàn tác</em> hoặc <em>Reset về ban đầu</em> cho lượt thử nghiệm tiếp theo.
+          <strong>Đã chốt danh sách công việc (mô phỏng Option 1 — chưa gửi đi đâu).</strong> Bạn có thể bấm <em>Sao chép danh sách (Text)</em> để tự dán sang nhóm chat, hoặc bấm <em>Hoàn tác</em> / <em>Reset về ban đầu</em>.
         </div>
+
+        <div id="copyFeedbackBox" class="notice hidden" style="margin-bottom: 12px;"></div>
 
         <div style="display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap;">
           <div class="toolbar-group">
             <button class="btn" id="btnBackTo2">← Quay lại chỉnh sửa</button>
             <button class="btn" id="btnUndoScreen3" disabled>↶ Hoàn tác (Undo)</button>
           </div>
-          <button class="btn btn-primary" id="btnConfirmFinal">✓ Xác nhận &amp; Chốt danh sách</button>
+          <div class="toolbar-group">
+            <button class="btn" id="btnCopyList">📋 Sao chép danh sách (Text)</button>
+            <button class="btn btn-primary" id="btnConfirmFinal">✓ Xác nhận &amp; Chốt bản nháp (chưa gửi)</button>
+          </div>
         </div>
       </div>
     </section>
@@ -857,8 +862,66 @@
     });
 
     document.getElementById("btnBackTo2").addEventListener("click", () => {
+      document.getElementById("copyFeedbackBox").classList.add("hidden");
       state.screen = 2;
       render();
+    });
+
+    function buildPlainTextList() {
+      const activeTasks = state.tasks.filter(t => t.decision !== "rejected");
+      const lines = ["DANH SÁCH CÔNG VIỆC SAU CUỘC HỌP (BẢN NHÁP ĐÃ RÀ SOÁT):"];
+      if (activeTasks.length === 0) {
+        lines.push("- Không có nhiệm vụ nào được giữ lại.");
+      } else {
+        activeTasks.forEach((item, idx) => {
+          const dep = item.dependency ? ` (${item.dependency})` : "";
+          lines.push(`${idx + 1}. [${item.assignee}] ${item.task}${dep} — Thời hạn: ${item.deadline} [${item.evidenceStatus}]`);
+        });
+      }
+      if (state.monitoring.keptAsNote) {
+        lines.push(`- Theo dõi tiến độ: ${state.monitoring.text}`);
+      }
+      return lines.join("\n");
+    }
+
+    function copyTextSafely(text) {
+      if (navigator.clipboard && window.isSecureContext) {
+        return navigator.clipboard.writeText(text);
+      }
+      return new Promise((resolve, reject) => {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.focus();
+        ta.select();
+        try {
+          const ok = document.execCommand("copy");
+          document.body.removeChild(ta);
+          if (ok) resolve();
+          else reject(new Error("copy failed"));
+        } catch (err) {
+          document.body.removeChild(ta);
+          reject(err);
+        }
+      });
+    }
+
+    document.getElementById("btnCopyList").addEventListener("click", () => {
+      const text = buildPlainTextList();
+      const box = document.getElementById("copyFeedbackBox");
+      copyTextSafely(text)
+        .then(() => {
+          box.className = "notice ok";
+          box.textContent = "Đã sao chép danh sách công việc dạng văn bản (bạn có thể tự dán vào nhóm chat; hệ thống không tự gửi).";
+          box.classList.remove("hidden");
+        })
+        .catch(() => {
+          box.className = "notice";
+          box.innerHTML = `<strong>Không truy cập được clipboard tự động — hãy copy thủ công đoạn dưới đây:</strong><pre style="white-space:pre-wrap;margin:8px 0 0;font-family:inherit;">${escapeHtml(text)}</pre>`;
+          box.classList.remove("hidden");
+        });
     });
 
     document.getElementById("btnConfirmFinal").addEventListener("click", () => {
@@ -871,6 +934,7 @@
     document.getElementById("btnUndoScreen3").addEventListener("click", undo);
 
     document.getElementById("btnReset").addEventListener("click", () => {
+      document.getElementById("copyFeedbackBox").classList.add("hidden");
       state = createInitialState();
       render();
     });

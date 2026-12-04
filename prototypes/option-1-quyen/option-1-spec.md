@@ -17,7 +17,7 @@ tags: []
 | **1. Expectation** | Thông báo rõ ngay từ Màn 1 & Màn 2: AI tự phân tích Meeting Notes để tạo **bản nháp**, đánh dấu mục *Chưa rõ / Mâu thuẫn*, và **không tự suy đoán** người phụ trách hay deadline bị thiếu. |
 | **2. Role & Agency** | **AI được làm:** phân tích, trích xuất bản nháp, tách riêng hoạt động theo dõi của nhóm trưởng.<br>**AI không được làm:** tự suy đoán người phụ trách/deadline, tự gửi chốt khi người dùng chưa duyệt (**Ask**). |
 | **3. Evidence & Uncertainty** | Mỗi dòng có nút **Xem nguồn** để tô sáng đúng đoạn trích trong Meeting Notes gốc. Dùng đúng 3 trạng thái: **Có căn cứ / Chưa rõ / Mâu thuẫn** (không dùng `%` độ tin cậy). |
-| **4. Control & Recovery** | Đủ các cơ chế: **Preview**, **Edit** (sửa trực tiếp), **Accept**, **Reject**, **Undo** (hoàn tác nhiều bước), **Thêm việc thủ công**, nút **Báo AI trích xuất sai** (chỉ tác động phiên mô phỏng hiện tại), và nút **Reset về ban đầu**. |
+| **4. Control & Recovery** | Đủ các cơ chế: **Preview**, **Edit** (sửa trực tiếp), **Accept**, **Reject**, **Undo** (hoàn tác nhiều bước), **Thêm việc thủ công**, nút **Báo AI trích xuất sai** (chỉ tác động phiên mô phỏng hiện tại), nút **Sao chép danh sách (Text)** để người dùng tự dán sang nhóm chat (làm rõ hệ thống *chưa gửi*), và nút **Reset về ban đầu**. |
 
 ---
 
