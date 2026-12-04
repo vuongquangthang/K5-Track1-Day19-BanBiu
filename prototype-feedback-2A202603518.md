@@ -94,13 +94,13 @@
 
 ---
 
-## 5. Đúc kết 4 tầng tư duy sau buổi test (The 4 Cognitive Layers)
+## 5. Tổng hợp 4 tầng sau buổi test
 
-| Tầng | Nội dung đúc kết |
+| Tầng | Nội dung |
 |---|---|
-| **1. Observed (Quan sát khách quan)** | Tester không bấm `Xem nguồn` ở Option 1, đọc *"dự kiến 12/12"* như deadline chốt, hiểu nhầm `Chưa rõ` là lỗi cho đến khi được giải thích, và nói sẽ không gửi bản nháp ngay. Ở Option 2, tester ban đầu tưởng nút `Kiểm tra bằng AI` sẽ tự sửa bảng nhưng sau lần đầu thì tự dùng được. Ở Option 3, tester đọc kỹ tin nhắn mô phỏng, nhầm bước tick xác nhận là gửi thật, và muốn tự chọn lúc nhắc. |
-| **2. Interpreted (Diễn giải nhận định)** | *(Suy luận)* Điểm cản trở lớn nhất của Option 1 là **niềm tin**, không phải tốc độ; nút `Xem nguồn` và nhãn trạng thái chưa đủ nổi bật nên người dùng không tự đối chiếu và dễ đọc lướt chữ *"dự kiến"*. Nhu cầu nhắc việc của Option 3 có thật, nhưng người dùng cần quyền chủ động kiểm soát lịch nhắc và cần thấy rõ trạng thái mô phỏng ngay cạnh thao tác xác nhận. |
-| **3. Decided – Next Change (Đề xuất hành động)** | (1) **Option 1:** Làm nổi nút `Xem nguồn` và đánh dấu rõ các ô AI không chắc (`Chưa rõ`, `dự kiến`).<br>(2) **Option 2:** Đổi nhãn `Kiểm tra bằng AI` thành `"Soát lỗi (không tự sửa)"`.<br>(3) **Option 3:** Nêu rõ *"mô phỏng, chưa gửi thật"* ngay tại bước tick xác nhận, và cho người dùng chọn lịch nhắc, bật/tắt từng lần. |
-| **4. Still Unproven (Chưa thể chứng minh)** | Chưa biết hành vi này có lặp lại với nhóm tester khác hay không (mới có 1 phiên); chưa đo được thời gian hoàn thành thực tế giữa 3 Option; chưa kiểm chứng việc nhắc việc có thật sự cải thiện tiến độ nhóm. |
+| **1. Observed** | Tester không bấm `Xem nguồn` ở Option 1, đọc *"dự kiến 12/12"* như deadline chốt, tưởng `Chưa rõ` là lỗi cho đến khi được giải thích, và nói sẽ không gửi bản nháp ngay. Ở Option 2, ban đầu tester tưởng nút `Kiểm tra bằng AI` sẽ tự sửa bảng nhưng sau lần đầu thì tự dùng được. Ở Option 3, tester đọc kỹ tin nhắn mô phỏng, nhầm bước tick xác nhận là gửi thật, và muốn tự chọn lúc nhắc. |
+| **2. Interpreted** | Vướng mắc chính của Option 1 là độ tin cậy, không phải tốc độ; nút `Xem nguồn` và nhãn trạng thái chưa đủ rõ nên người dùng không tự đối chiếu và dễ đọc lướt chữ *"dự kiến"*. Nhu cầu nhắc việc của Option 3 có thật, nhưng người dùng muốn tự chọn lịch nhắc và cần thấy rõ đang ở chế độ mô phỏng ngay chỗ xác nhận. |
+| **3. Decided – Next Change** | (1) **Option 1:** Làm nổi nút `Xem nguồn` và đánh dấu rõ các ô AI không chắc (`Chưa rõ`, `dự kiến`).<br>(2) **Option 2:** Đổi nhãn `Kiểm tra bằng AI` thành `"Soát lỗi (không tự sửa)"`.<br>(3) **Option 3:** Ghi rõ *"mô phỏng, chưa gửi thật"* ngay chỗ tick xác nhận, và cho phép tự chọn lịch nhắc, bật/tắt từng lần. |
+| **4. Still Unproven** | Chưa biết hành vi này có lặp lại với người khác hay không (mới có 1 phiên); chưa đo thời gian hoàn thành giữa 3 Option; chưa kiểm chứng việc nhắc việc có thật sự cải thiện tiến độ nhóm. |
 
 - **Giới hạn phiên:** Có 2 điểm người điều phối phải giải thích/xác nhận trong lúc test (`Chưa rõ` ở Option 1 và *"đây là mô phỏng"* ở Option 3), cho thấy bản thân hai giao diện đó chưa tự giải thích trọn vẹn khi không có người hướng dẫn.

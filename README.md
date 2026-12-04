@@ -36,16 +36,16 @@ Chi tiết Comparison Contract (70/30), Distance Check và Human–AI Decision T
 ## 4. Đóng góp của từng thành viên
 
 - **Nguyễn Mạnh Quyền (`2A202603518`) — Option 1:**
-  - Thiết kế và xây dựng micro-prototype **Option 1** ([option-1.html](prototypes/option-1-quyen/option-1.html), [option-1-spec.md](prototypes/option-1-quyen/option-1-spec.md)) thể hiện đủ 4 trụ cột *Expectation / Role & Agency / Evidence / Control & Recovery* (tô sáng nguồn trích xuất từng dòng và đa đoạn `Đoạn 3, Đoạn 5`, tách riêng mục theo dõi của nhóm trưởng, hỗ trợ `Edit / Accept / Reject / Undo / Thêm việc thủ công / Báo AI sai / Reset`).
-  - Đóng góp phần hoàn thiện chuẩn hóa repo nộp bài: đồng bộ Option 1 về đúng 5 mục Synthetic Meeting Notes dùng chung, xây dựng bộ kiểm thử tự động [test.cjs](prototypes/option-1-quyen/test.cjs) + [TEST_NOTES.md](prototypes/option-1-quyen/TEST_NOTES.md), triển khai cải tiến nút `Sao chép danh sách (Text)` ở Màn hình 3, lập phiếu [prototype-feedback-2A202603518.md](prototype-feedback-2A202603518.md) và tổng hợp các tài liệu cấu trúc repo (`TEAM.md`, `three-option-design-sheet.md`, `prototype-link.md`, `group-feedback-synthesis.md`, `ai-support-log.md`).
+  - Làm prototype **Option 1** ([option-1.html](prototypes/option-1-quyen/option-1.html), [option-1-spec.md](prototypes/option-1-quyen/option-1-spec.md)) với luồng xem nguồn từng dòng (`Đoạn 3, Đoạn 5`), tách riêng việc theo dõi của nhóm trưởng, cùng các nút `Chấp nhận / Sửa / Từ chối / Hoàn tác / Thêm thủ công / Báo AI sai / Sao chép danh sách`.
+  - Đồng bộ lại bộ 5 ghi chú dùng chung, viết kiểm thử [test.cjs](prototypes/option-1-quyen/test.cjs), thực hiện buổi test trực tiếp với Vũ Văn Hảo ([prototype-feedback-2A202603518.md](prototype-feedback-2A202603518.md)) và gom các tài liệu nộp bài của nhóm (`TEAM.md`, `three-option-design-sheet.md`, `prototype-link.md`, `group-feedback-synthesis.md`, `ai-support-log.md`).
 
 - **Vương Quang Thắng (`2A202603855`) — Option 2:**
-  - Thiết kế và xây dựng prototype **Option 2** bằng React/Vite/TypeScript tại [prototypes/option-2-thang](prototypes/option-2-thang/README.md) với cơ chế người dùng tự tạo danh sách và AI kiểm tra theo yêu cầu.
-  - Tham gia soạn thảo bộ tài liệu thiết kế chung Chặng 2–5 (`docs/CHANG2_SOLUTION_DESIGN.md`, `docs/CHANG3_HUMAN_AI_DESIGN.md`, `docs/MEETING_NOTES_FIXTURE.md`, `docs/PROTOTYPE_HANDOFF.md`, `docs/CHANG5_TESTING_TRANSCRIPT.md`) và lập phiếu [prototype-feedback-2A202603855.md](prototype-feedback-2A202603855.md). *(Có thể bổ sung thêm phần hỗ trợ đồng đội cụ thể nếu cần.)*
+  - Làm prototype **Option 2** bằng React/Vite/TypeScript tại [prototypes/option-2-thang](prototypes/option-2-thang/README.md) theo hướng người dùng tự nhập và bấm AI kiểm tra khi cần.
+  - Tham gia soạn tài liệu thiết kế Chặng 2–5 (`docs/CHANG2_SOLUTION_DESIGN.md`, `docs/CHANG3_HUMAN_AI_DESIGN.md`, `docs/MEETING_NOTES_FIXTURE.md`, `docs/PROTOTYPE_HANDOFF.md`, `docs/CHANG5_TESTING_TRANSCRIPT.md`) và lập phiếu [prototype-feedback-2A202603855.md](prototype-feedback-2A202603855.md).
 
 - **Nguyễn Xuân Hùng (`2A202603599`) — Option 3:**
-  - Thiết kế và xây dựng prototype **Option 3** ([prototypes/option-3-hung](prototypes/option-3-hung/index.html)) kèm bộ kiểm thử tự động [test.cjs](prototypes/option-3-hung/test.cjs) và [TEST_NOTES.md](prototypes/option-3-hung/TEST_NOTES.md).
-  - Thực hiện phiên kiểm thử qua Discord (08 phút 54 giây với QA công ty game) và lập phiếu [prototype-feedback-2A202603599.md](prototype-feedback-2A202603599.md). *(Có thể bổ sung thêm phần hỗ trợ đồng đội cụ thể nếu cần.)*
+  - Làm prototype **Option 3** ([prototypes/option-3-hung](prototypes/option-3-hung/index.html)) kèm kiểm thử [test.cjs](prototypes/option-3-hung/test.cjs) và [TEST_NOTES.md](prototypes/option-3-hung/TEST_NOTES.md).
+  - Điều phối phiên test qua Discord (08 phút 54 giây với QA công ty game) và lập phiếu [prototype-feedback-2A202603599.md](prototype-feedback-2A202603599.md).
 
 ---
 
@@ -65,6 +65,6 @@ Chi tiết Comparison Contract (70/30), Distance Check và Human–AI Decision T
 
 Chi tiết đầy đủ xem tại [ai-support-log.md](ai-support-log.md).
 
-- **Nguyễn Mạnh Quyền (`2A202603518`):** Dùng trợ lý AI (Antigravity / Gemini) hỗ trợ cập nhật `option-1.html`, viết script test `test.cjs`, và chuẩn hóa tài liệu Chặng 5–6; đã tự phát hiện và sửa lỗi lệch fixture (`04/12`, `05/12` và dòng `Mâu thuẫn` tự tạo), sửa lỗi trạng thái nút `Undo` khi bấm Reset ở Màn hình 3, và đối chiếu chỉnh sửa ghi chép phiên test thật với Vũ Văn Hảo cho khớp đúng giao diện của nhóm.
+- **Nguyễn Mạnh Quyền (`2A202603518`):** Dùng Antigravity / Gemini hỗ trợ sửa `option-1.html`, viết `test.cjs` và sắp xếp tài liệu nộp bài; tự kiểm tra và sửa lỗi lệch ngày fixture, lỗi nút `Undo` khi bấm Reset, và chỉnh lại ghi chép buổi test với Vũ Văn Hảo cho đúng giao diện của nhóm.
 - **Nguyễn Xuân Hùng (`2A202603599`):** Dùng ChatGPT/Codex hỗ trợ prototype Option 3, kiểm tra và dự thảo phiếu từ bản ghi; tự điều phối phiên thử, chỉnh sửa và xác nhận thông tin tester. Bản chép tự động có lỗi nên phiếu phân biệt nội dung đã xác nhận với suy luận.
 - **Vương Quang Thắng (`2A202603855`):** Mục nhật ký cá nhân còn chờ thành viên bổ sung để đảm bảo đúng thực tế.
