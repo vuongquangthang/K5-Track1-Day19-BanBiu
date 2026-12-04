@@ -1,4 +1,4 @@
-# Prototype Testing & Feedback – Chặng 5 (Option 1, Option 2 & Option 3)
+# Phiếu ghi nhận kiểm thử ba phương án – Chặng 6
 
 ## 1. Thông tin phiên thử nghiệm
 
@@ -7,6 +7,7 @@
 | Dự án / Case | BanBiu – Case 6: Meeting Notes |
 | Người điều phối | Nguyễn Xuân Hùng (2A202603599) |
 | Tester | **QA của 1 công ty game** |
+| Liên hệ với Day 17 | Là người đã được Nguyễn Xuân Hùng phỏng vấn ở Day 17. |
 | Ngày thử nghiệm | 03/12/2026 |
 | Hình thức | Trực tuyến qua Discord; có bản ghi màn hình và âm thanh |
 | Thứ tự thảo luận | Option 1 → Option 2 → Option 3 |
@@ -28,15 +29,9 @@
 - **01:27–02:00:** Có câu hỏi về công nghệ AI sử dụng và giao diện trên web/mobile. Đây là nội dung trao đổi, không chứng minh prototype đã kết nối model hay có ứng dụng mobile thật.
 - **02:35–03:40:** Thảo luận về bản nháp do AI tạo, quyền kiểm duyệt, tiết kiệm thời gian và khả năng AI làm chưa tốt. Người điều phối có hướng dẫn bước xem trước. Ở khung hình khoảng **03:30**, phần xem trước danh sách xuất hiện.
 
-### Observation sheet
+### Ghi nhận hành vi
 
-| Hành vi | Ghi nhận từ phiên |
-|---|---|
-| First action | Nhận được demo product từ file zip và mở lên sẵn sàng dùng thử |
-| Hesitation / misunderstanding | Không đủ căn cứ để xác định điểm do dự hoặc cách hiểu sai cụ thể của tester. |
-| Evidence read / ignored | tester có mở và đọc nguồn. |
-| Help needed | Có giải thích cơ chế và hướng dẫn bước xem trước; 5 lần yêu cầu mở và đọc bước. |
-| Correction / recovery | tester hoàn toàn tự sửa theo hướng dẫn. |
+Tester nhận tệp demo, giải nén và tự mở để dùng thử. Tester có mở và đọc nguồn. Người điều phối đã giải thích cơ chế, hướng dẫn bước xem trước và ghi nhận năm lần yêu cầu mở và đọc các bước; tester tự sửa theo hướng dẫn. Chưa đủ căn cứ để xác định cụ thể điểm do dự hoặc hiểu nhầm của tester.
 
 ## 4. Option 2 — Người dùng tạo danh sách, AI kiểm tra theo yêu cầu
 
@@ -46,15 +41,9 @@
 - **04:30–05:00:** Các khung hình lần lượt cho thấy danh sách công việc và vùng kết quả kiểm tra. Từ các khung hình lấy mẫu không thể khẳng định tester hay người điều phối là người bấm.
 - **05:00–06:07:** Trao đổi về mức hữu ích của việc kiểm tra mâu thuẫn và tính rõ ràng của giao diện. Có câu hỏi liệu giao diện có rối mắt hay không, sau đó có phản hồi liên quan đến việc đọc, hiểu các nhiệm vụ và kết quả kiểm tra. Bản chép chưa đủ chắc để gắn nguyên văn hoặc xác định toàn bộ lượt nói.
 
-### Observation sheet
+### Ghi nhận hành vi
 
-| Hành vi | Ghi nhận từ phiên |
-|---|---|
-| First action | tester xong option 1 thì được giới thiệu qua option 2 để test chức năng khác. |
-| Hesitation / misunderstanding | Có trao đổi quanh thao tác thêm nhiều mục và vai trò kiểm tra của AI; không xác định được thời gian do dự hoặc lời chính xác của từng người. |
-| Evidence read / ignored | Vùng giải thích/kết quả kiểm tra hiển thị trong các khung hình khoảng **05:00–06:00**; tester đã đọc nguồn. |
-| Help needed | Có thuyết minh và chỉ dẫn trong quá trình thử; tester yêu cầu khá nhiều lần hỗ trợ. |
-| Correction / recovery | tester đã tự thao tác, sửa. |
+Sau Option 1, tester được giới thiệu Option 2 và thử chức năng khác. Hai bên trao đổi về việc thêm nhiều mục và vai trò kiểm tra của AI, nhưng không xác định được thời gian do dự hay lời chính xác của từng người. Vùng giải thích và kết quả kiểm tra xuất hiện trong các khung hình khoảng **05:00–06:00**; theo ghi nhận của người điều phối, tester đã đọc nguồn và tự thao tác chỉnh sửa. Người điều phối có thuyết minh, chỉ dẫn và hỗ trợ nhiều lần.
 
 ## 5. Option 3 — Tạo bảng, gửi và nhắc việc mô phỏng
 
@@ -64,26 +53,31 @@
 - **06:34–06:52:** Có trao đổi về việc nhắc hạn chỉ trong ứng dụng và khả năng nhắc ở nơi khác. Trong hội thoại có mô tả về thông báo trên app; **bản prototype hiện tại chỉ mô phỏng và không tạo thông báo thật**, vì vậy không xem lời mô tả đó là bằng chứng tính năng đã hoạt động.
 - **07:14–08:10:** Trao đổi về cải thiện giao diện, cách tổ chức ba option và lịch; sau đó có nhắc rằng bản demo chưa thể thao tác chi tiết tất cả nút. Một số câu chưa rõ người nói hoặc nội dung chính xác, nên chưa quy thành yêu cầu cụ thể của tester.
 
-### Observation sheet
+### Ghi nhận hành vi
 
-| Hành vi | Ghi nhận từ phiên |
-|---|---|
-| First action | tester đã có zip của option 3 và tự thao tác. |
-| Hesitation / misunderstanding | Có trao đổi về nơi nhận nhắc việc; không thấy bị lỗi khi nhận việc. |
-| Evidence read / ignored | tester không mở nguồn vì có người điều phối nhưng đã có đọc cảnh báo. |
-| Help needed | Có giới thiệu và giải thích khu vực gửi/nhắc; không có số lần hỏi đáng tin cậy. |
-| Correction / recovery | tester tự sửa, hoàn tác, tạm dừng hay đổi lịch. |
+Tester đã có tệp Option 3 và tự thao tác. Trong phiên có trao đổi về nơi nhận nhắc việc; không ghi nhận lỗi khi nhận việc. Tester đọc cảnh báo nhưng không mở nguồn khi có người điều phối hỗ trợ. Người điều phối giới thiệu và giải thích khu vực gửi, nhắc việc; không có số lần hỏi đáng tin cậy. Theo ghi nhận của người điều phối, tester đã tự thao tác với các chức năng sửa, hoàn tác, tạm dừng hoặc đổi lịch; bản ghi chưa đủ rõ để xác định chi tiết từng thao tác.
 
 ## 6. Lựa chọn và đánh đổi
 
-Người điều phối xác nhận người thử chọn **Option 1 vì thấy hữu ích**. vì công ty của họ sau mỗi cuộc họp thực sụ cần những phần mềm như này để tiết kiệm được thời gian cho thư kí làm việc và mỗi người cũng rõ các task mình nhận đươc hơn
+Người điều phối xác nhận tester chọn **Option 1 vì thấy hữu ích**. Theo thông tin người điều phối cung cấp, công ty của tester có nhu cầu hỗ trợ sau họp: tiết kiệm thời gian ghi chép cho thư ký và giúp mỗi người biết rõ công việc được giao.
+
+**Đánh đổi suy luận:** Để tiết kiệm thời gian nhờ bản nháp do AI tạo, người dùng vẫn cần dành thời gian kiểm tra nguồn, rà soát và sửa các nhiệm vụ trước khi chốt, vì AI có thể tách thiếu ý hoặc ghi sai. Đây là phân tích của người điều phối, chưa phải đánh đổi được tester xác nhận trực tiếp.
+
 ## 7. Tổng hợp và giới hạn
+
+| Phương án | Ghi nhận từ phiên thử |
+|---|---|
+| **Option 1** | Tester chọn phương án này vì thấy hữu ích; đã mở và đọc nguồn, có hướng dẫn khi xem trước và tự sửa theo hướng dẫn. |
+| **Option 2** | Tester đọc nguồn, tự thao tác và chỉnh sửa; quá trình thử có thuyết minh, chỉ dẫn và nhiều lần hỗ trợ. Có trao đổi về việc đọc, hiểu nhiệm vụ và kết quả kiểm tra. |
+| **Option 3** | Tester tự thao tác và đọc cảnh báo; có trao đổi về nơi nhận nhắc việc và cải thiện giao diện. Chức năng gửi và nhắc hiện chỉ là mô phỏng. |
 
 | Tầng | Nội dung |
 |---|---|
-| **Observed** | Video thể hiện cuộc trao đổi về cả ba option; có phần hướng dẫn thao tác, thảo luận về kiểm tra công việc và nơi nhận nhắc việc. Các khung hình cho thấy trạng thái giao diện tại các mốc được nêu ở trên. |
-| **Interpreted** | Cách trình bày giao diện và kênh nhận nhắc là những chủ đề nên tìm hiểu thêm; một cuộc trao đổi không đủ để khái quát nhu cầu của người dùng. |
-| **Decided – Next Change** | Chưa chốt ở mức nhóm. Cần đối chiếu ba phiếu rồi thống nhất đúng một thay đổi dựa trên bằng chứng. |
-| **Still Unproven** | Sự đánh đổi của tester; khả năng người dùng tự hoàn thành ba luồng khi không có hướng dẫn; mức độ lặp lại ở các phiên khác và giá trị thị trường. |
+| **Observed** | Video thể hiện cuộc trao đổi về cả ba option; có phần hướng dẫn thao tác, thảo luận về kiểm tra công việc và nơi nhận nhắc việc. Tester tự đánh giá rằng UX/UI cần được cải thiện. Các khung hình cho thấy trạng thái giao diện tại các mốc được nêu ở trên. |
+| **Interpreted** | Nhận xét của tester cho thấy trải nghiệm và giao diện cần được xem xét cải thiện. Cần tìm hiểu cụ thể những điểm gây khó khăn và kênh nhận nhắc phù hợp; một cuộc trao đổi không đủ để khái quát nhu cầu của người dùng. |
+| **Decided – Next Change** | Đề xuất cho Option 3: làm rõ thứ tự các bước tạo bảng, xem trước, gửi và nhắc việc trên giao diện để người dùng dễ theo dõi hơn. Đây là đề xuất từ phiên thử, chưa phải quyết định chung của nhóm; cần đối chiếu ba phiếu và thử lại với người dùng. |
+| **Still Unproven** | Tester có thực sự chấp nhận đánh đổi được suy luận ở trên hay không; khả năng người dùng tự hoàn thành ba luồng khi không có hướng dẫn; mức độ lặp lại ở các phiên khác và giá trị thị trường. |
 
-**Giới hạn phiên:** Người điều phối có thuyết minh cách dùng và đặt một số câu hỏi hướng đến tính hữu ích hoặc giao diện. Vì vậy không coi phiên này là bằng chứng rằng người thử đã tự hiểu và tự hoàn thành mọi thao tác. Tên tester để trống theo yêu cầu người điều phối; bản ghi gốc được giữ riêng, không đưa vào repo.
+**Dữ kiện trái kỳ vọng:** Phiên thử cần nhiều sự hướng dẫn, trong khi mục tiêu là để người dùng tự khám phá giao diện. Điều này gợi ý cần kiểm tra lại tính dễ hiểu của các bước; chưa đủ căn cứ xác định chính xác thành phần giao diện gây khó khăn.
+
+**Giới hạn phiên:** Người điều phối có thuyết minh cách dùng và đặt một số câu hỏi hướng đến tính hữu ích hoặc giao diện. Vì vậy không coi phiên này là bằng chứng rằng người thử đã tự hiểu và tự hoàn thành mọi thao tác. Phiếu ghi nhận vai trò tester là QA của một công ty game; bản ghi gốc được giữ riêng, không đưa vào repo.
