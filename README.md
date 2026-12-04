@@ -1,20 +1,69 @@
 # K5-Track1-Day19-BanBiu
 
-Dự án nhóm **BanBiu – Case 6: Meeting Notes** (Lab ngày 19), kiểm tra luồng tương tác Human–AI qua 3 phương án thiết kế trên cùng bộ dữ liệu giả lập.
+> **Báo cáo nhóm BanBiu – Lab ngày 19** (`Three Prototypes, One Next Change`)  
+> Danh sách thành viên xem tại [TEAM.md](TEAM.md) · Liên kết prototype xem tại [prototype-link.md](prototype-link.md).
 
-## Tài liệu theo chặng
+---
 
-| Chặng | Nội dung | Tài liệu |
+## 1. Case của nhóm
+
+- **Case:** Case 6 – Meeting Notes (hỗ trợ người điều phối tổng hợp và thống nhất danh sách công việc sau cuộc họp nhóm online).
+- **Bối cảnh dữ liệu:** Nhóm giữ nguyên hướng nghiên cứu từ ngày 17 và chuẩn hóa bộ 5 ghi chú giả lập dùng chung tại [MEETING_NOTES_FIXTURE.md](docs/MEETING_NOTES_FIXTURE.md) (*Synthetic Meeting Notes – Nhóm phát triển website*) để so sánh khoa học cả 3 prototype.
+
+---
+
+## 2. Hypothesis Problem
+
+> Khi **cuộc họp nhóm online kết thúc và có nhiều nhiệm vụ cần tiếp tục thực hiện** *(Situation)*, **người điều phối hoặc nhóm trưởng chịu trách nhiệm tổng hợp nội dung cuộc họp và đảm bảo các thành viên hiểu nhiệm vụ** *(User)* gặp khó khi **duy trì thông tin thống nhất về nội dung nhiệm vụ, người phụ trách và thời hạn để các thành viên có thể bắt đầu thực hiện** *(Job)* bởi vì **một số yêu cầu được trao đổi bằng lời nói hoặc phân tán qua nhiều kênh, khiến phạm vi công việc chưa rõ và cần xác nhận lại** *(Barrier)*, dẫn đến **người điều phối phải nhắn tin, gọi điện hỏi lại và tổng hợp thủ công, làm tăng thời gian phối hợp và nguy cơ hiểu nhầm hoặc bỏ sót nhiệm vụ** *(Consequence)*.
+
+- **Căn cứ tham chiếu từ ngày 17 (Working Hypothesis):** *"Có một số nhiệm vụ chưa rõ yêu cầu nên các thành viên phải nhắn tin hỏi lại nhóm trưởng để xác nhận."*
+- **Ẩn số then chốt (Unknown):** Người điều phối có thực sự cần AI tự động trích xuất nhiệm vụ, người phụ trách và deadline, hay chỉ cần cơ chế giúp thông tin trình bày rõ ràng, dễ xác nhận và cập nhật?
+
+---
+
+## 3. Three Solution Options
+
+Chi tiết Comparison Contract (70/30), Distance Check và Human–AI Decision Table xem tại [three-option-design-sheet.md](three-option-design-sheet.md).
+
+| Phương án | Cơ chế cốt lõi (30% khác biệt) | Link trải nghiệm & Tài liệu |
 |---|---|---|
-| Chặng 2 | Solution Design & Comparison Contract | [CHANG2_SOLUTION_DESIGN.md](docs/CHANG2_SOLUTION_DESIGN.md) |
-| Chặng 3 | Human–AI Interaction Design | [CHANG3_HUMAN_AI_DESIGN.md](docs/CHANG3_HUMAN_AI_DESIGN.md) |
-| Chặng 4 | Fixture dùng chung & Handoff | [MEETING_NOTES_FIXTURE.md](docs/MEETING_NOTES_FIXTURE.md) · [PROTOTYPE_HANDOFF.md](docs/PROTOTYPE_HANDOFF.md) |
-| Chặng 5 | Kịch bản test & Tổng hợp nhóm | [CHANG5_TESTING_TRANSCRIPT.md](docs/CHANG5_TESTING_TRANSCRIPT.md) · [CHANG5_SYNTHESIS.md](docs/CHANG5_SYNTHESIS.md) |
+| **Option 1 – AI tự phân tích** *(Nguyễn Mạnh Quyền)* | AI chủ động phân tích Meeting Notes để tạo bản nháp danh sách công việc, gắn nhãn `Có căn cứ / Chưa rõ`, tách riêng hoạt động theo dõi của nhóm trưởng; người dùng xem nguồn, `Chấp nhận / Sửa / Từ chối / Hoàn tác`, chốt bản nháp và sao chép text. | [option-1.html](prototypes/option-1-quyen/option-1.html) · [Spec](prototypes/option-1-quyen/option-1-spec.md) · [Tests](prototypes/option-1-quyen/TEST_NOTES.md) |
+| **Option 2 – User chủ động, AI kiểm tra** *(Vương Quang Thắng)* | Người điều phối tự đọc Meeting Notes và tự nhập danh sách công việc; AI chỉ kiểm tra đối chiếu khi được bấm gọi, chỉ ra mục `Chưa rõ / Mâu thuẫn` kèm trích dẫn nguồn để người dùng tự quyết định sửa hay bỏ qua. | [prototypes/option-2-thang](prototypes/option-2-thang/README.md) |
+| **Option 3 – AI tạo bảng, gửi & nhắc việc** *(Nguyễn Xuân Hùng)* | AI dựng sẵn bảng công việc từ ghi chú, hỗ trợ xem trước nội dung gửi nhóm chat và cấu hình nhắc việc trước hạn (mô phỏng) với bước tick xác nhận và khả năng sửa/hoàn tác/tạm dừng. | [index.html](prototypes/option-3-hung/index.html) · [README](prototypes/option-3-hung/README.md) · [Tests](prototypes/option-3-hung/TEST_NOTES.md) |
 
-## Ba Prototype (Chặng 4) & Phiếu thử nghiệm (Chặng 5)
+---
 
-| Thành viên | MSSV | Phương án | Prototype | Phiếu Chặng 5 |
-|---|---|---|---|---|
-| Nguyễn Mạnh Quyền | `2A202603518` | Option 1 – AI tự phân tích & tạo bản nháp | [option-1.html](prototypes/option-1-quyen/option-1.html) ([Spec](prototypes/option-1-quyen/option-1-spec.md)) | [prototype-feedback-2A202603518.md](prototype-feedback-2A202603518.md) |
-| Vương Quang Thắng | `2A202603855` | Option 2 – Người dùng tự tạo, AI kiểm tra | [prototypes/option-2-thang](prototypes/option-2-thang/README.md) | [prototype-feedback-2A202603855.md](prototype-feedback-2A202603855.md) |
-| Nguyễn Xuân Hùng | `2A202603599` | Option 3 – AI tạo bảng, gửi & nhắc việc mô phỏng | [index.html](prototypes/option-3-hung/index.html) ([README](prototypes/option-3-hung/README.md)) | [prototype-feedback-2A202603599.md](prototype-feedback-2A202603599.md) |
+## 4. Đóng góp của từng thành viên
+
+- **Nguyễn Mạnh Quyền (`2A202603518`) — Option 1:**
+  - Thiết kế và xây dựng micro-prototype **Option 1** ([option-1.html](prototypes/option-1-quyen/option-1.html), [option-1-spec.md](prototypes/option-1-quyen/option-1-spec.md)) thể hiện đủ 4 trụ cột *Expectation / Role & Agency / Evidence / Control & Recovery* (tô sáng nguồn trích xuất từng dòng và đa đoạn `Đoạn 3, Đoạn 5`, tách riêng mục theo dõi của nhóm trưởng, hỗ trợ `Edit / Accept / Reject / Undo / Thêm việc thủ công / Báo AI sai / Reset`).
+  - Đóng góp phần hoàn thiện chuẩn hóa repo nộp bài: đồng bộ Option 1 về đúng 5 mục Synthetic Meeting Notes dùng chung, xây dựng bộ kiểm thử tự động [test.cjs](prototypes/option-1-quyen/test.cjs) + [TEST_NOTES.md](prototypes/option-1-quyen/TEST_NOTES.md), triển khai cải tiến nút `Sao chép danh sách (Text)` ở Màn hình 3, lập phiếu [prototype-feedback-2A202603518.md](prototype-feedback-2A202603518.md) và tổng hợp các tài liệu cấu trúc repo (`TEAM.md`, `three-option-design-sheet.md`, `prototype-link.md`, `group-feedback-synthesis.md`, `ai-support-log.md`).
+
+- **Vương Quang Thắng (`2A202603855`) — Option 2:**
+  - Thiết kế và xây dựng prototype **Option 2** bằng React/Vite/TypeScript tại [prototypes/option-2-thang](prototypes/option-2-thang/README.md) với cơ chế người dùng tự tạo danh sách và AI kiểm tra theo yêu cầu.
+  - Tham gia soạn thảo bộ tài liệu thiết kế chung Chặng 2–5 (`docs/CHANG2_SOLUTION_DESIGN.md`, `docs/CHANG3_HUMAN_AI_DESIGN.md`, `docs/MEETING_NOTES_FIXTURE.md`, `docs/PROTOTYPE_HANDOFF.md`, `docs/CHANG5_TESTING_TRANSCRIPT.md`) và lập phiếu [prototype-feedback-2A202603855.md](prototype-feedback-2A202603855.md). *(Có thể bổ sung thêm phần hỗ trợ đồng đội cụ thể nếu cần.)*
+
+- **Nguyễn Xuân Hùng (`2A202603599`) — Option 3:**
+  - Thiết kế và xây dựng prototype **Option 3** ([prototypes/option-3-hung](prototypes/option-3-hung/index.html)) kèm bộ kiểm thử tự động [test.cjs](prototypes/option-3-hung/test.cjs) và [TEST_NOTES.md](prototypes/option-3-hung/TEST_NOTES.md).
+  - Thực hiện phiên kiểm thử qua Discord (08 phút 54 giây với QA công ty game) và lập phiếu [prototype-feedback-2A202603599.md](prototype-feedback-2A202603599.md). *(Có thể bổ sung thêm phần hỗ trợ đồng đội cụ thể nếu cần.)*
+
+---
+
+## 5. Dữ liệu kiểm thử & Bài học
+
+- **Các phiếu kiểm thử đã lưu:**
+  - [prototype-feedback-2A202603599.md](prototype-feedback-2A202603599.md) (Hùng – *phiên thực tế có ghi âm Discord, 08 phút 54 giây*; có hướng dẫn bước xem trước từ điều phối).
+  - [prototype-feedback-2A202603855.md](prototype-feedback-2A202603855.md) (Thắng – *bản ghi mô phỏng*).
+  - [prototype-feedback-2A202603518.md](prototype-feedback-2A202603518.md) (Quyền – *bản ghi mô phỏng*).
+- **Tổng hợp 3 phiên, Next Change & Still Unproven:** Xem chi tiết bảng đối chiếu toàn đội tại [group-feedback-synthesis.md](group-feedback-synthesis.md) (và [CHANG5_SYNTHESIS.md](docs/CHANG5_SYNTHESIS.md)).
+  - **Next Change đã chốt & thực hiện:** Thêm nút **`📋 Sao chép danh sách (Text)`** ở Màn hình 3 của Option 1 và làm rõ nhãn **`✓ Xác nhận & Chốt bản nháp (chưa gửi)`** để tách bạch ranh giới bản nháp với việc gửi tin nhắn thật.
+  - **Still Unproven:** Chưa chứng minh được khả năng tự hoàn thành 100% không cần hướng dẫn trên nhiều tester thật độc lập, chưa đủ dữ liệu định lượng về sự đánh đổi giữa kiểm soát và tự động hóa, và không dùng kết quả prototype để khẳng định nhu cầu thị trường.
+
+---
+
+## 6. AI Support Log
+
+Chi tiết đầy đủ xem tại [ai-support-log.md](ai-support-log.md).
+
+- **Nguyễn Mạnh Quyền (`2A202603518`):** Dùng trợ lý AI (Antigravity / Gemini) hỗ trợ cập nhật `option-1.html`, viết script test `test.cjs`, và chuẩn hóa tài liệu Chặng 5–6; đã tự phát hiện và sửa lỗi lệch fixture (`04/12`, `05/12` và dòng `Mâu thuẫn` tự tạo), sửa lỗi trạng thái nút `Undo` khi bấm Reset ở Màn hình 3, và gắn nhãn minh bạch cho bản ghi mô phỏng.
+- **Vương Quang Thắng (`2A202603855`) & Nguyễn Xuân Hùng (`2A202603599`):** Đã chừa sẵn mục riêng trong [ai-support-log.md](ai-support-log.md) để từng thành viên tự điền trung thực phần dùng AI của mình.
