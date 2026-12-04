@@ -66,4 +66,5 @@ Chi tiết Comparison Contract (70/30), Distance Check và Human–AI Decision T
 Chi tiết đầy đủ xem tại [ai-support-log.md](ai-support-log.md).
 
 - **Nguyễn Mạnh Quyền (`2A202603518`):** Dùng trợ lý AI (Antigravity / Gemini) hỗ trợ cập nhật `option-1.html`, viết script test `test.cjs`, và chuẩn hóa tài liệu Chặng 5–6; đã tự phát hiện và sửa lỗi lệch fixture (`04/12`, `05/12` và dòng `Mâu thuẫn` tự tạo), sửa lỗi trạng thái nút `Undo` khi bấm Reset ở Màn hình 3, và gắn nhãn minh bạch cho bản ghi mô phỏng.
-- **Vương Quang Thắng (`2A202603855`) & Nguyễn Xuân Hùng (`2A202603599`):** Đã chừa sẵn mục riêng trong [ai-support-log.md](ai-support-log.md) để từng thành viên tự điền trung thực phần dùng AI của mình.
+- **Nguyễn Xuân Hùng (`2A202603599`):** Dùng ChatGPT/Codex hỗ trợ prototype Option 3, kiểm tra và dự thảo phiếu từ bản ghi; tự điều phối phiên thử, chỉnh sửa và xác nhận thông tin tester. Bản chép tự động có lỗi nên phiếu phân biệt nội dung đã xác nhận với suy luận.
+- **Vương Quang Thắng (`2A202603855`):** Mục nhật ký cá nhân còn chờ thành viên bổ sung để đảm bảo đúng thực tế.

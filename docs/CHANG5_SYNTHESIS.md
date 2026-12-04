@@ -29,7 +29,7 @@
   - **Option 3:** Bảng mặc định có 3 dòng (không hiện dòng của Nhóm trưởng trong bảng chính); phần gửi và nhắc việc là mô phỏng nên người dùng cần dấu hiệu rõ hơn để không nhầm với gửi tin nhắn thật.
 
 ### 2.2. Interpreted – Diễn giải ban đầu *(suy luận, không khẳng định tuyệt đối)*
-- Người dùng đánh giá cao **tốc độ tạo bản nháp sẵn** (Option 1) hơn việc tự gõ từ đầu (Option 2), nhưng vẫn cần **quyền kiểm duyệt rõ ràng và bước đầu ra tiện dụng** (xem trước / sao chép để tự gửi qua kênh chat quen dùng) trước khi tin tưởng dùng sau cuộc họp.
+- Tester thật chọn Option 1 vì thấy hữu ích; hai kịch bản mô phỏng gợi ý rằng tốc độ tạo bản nháp, quyền kiểm duyệt và khả năng sao chép có thể là những yếu tố cần kiểm tra thêm. Chưa thể kết luận ưu tiên chung của người dùng.
 - Nhãn nút xác nhận ở bước cuối cần nói rõ ranh giới **"bản nháp / chưa gửi"** để tránh hiểu nhầm giữa xác nhận nội dung với hành động gửi thật ra bên ngoài.
 
 ### 2.3. Decided – Next Change (Đúng 1 thay đổi ưu tiên đã thực hiện dựa trên bằng chứng)
