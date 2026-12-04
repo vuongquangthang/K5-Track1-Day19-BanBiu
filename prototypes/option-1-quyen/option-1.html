@@ -777,6 +777,9 @@
       document.getElementById("screen2").classList.toggle("hidden", state.screen !== 2);
       document.getElementById("screen3").classList.toggle("hidden", state.screen !== 3);
 
+      document.getElementById("btnUndo").disabled = state.history.length === 0;
+      document.getElementById("btnUndoScreen3").disabled = state.history.length === 0;
+
       document.querySelectorAll("#stepIndicator .step").forEach(el => {
         const s = Number(el.dataset.step);
         el.classList.remove("active", "done");
