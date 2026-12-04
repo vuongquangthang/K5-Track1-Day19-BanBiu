@@ -95,6 +95,7 @@
 | **Misunderstanding** | Không hiểu nhầm Màn hình 2 là bản chốt; nhận biết rõ mục `Hoạt động theo dõi` tách riêng khỏi task thành viên. |
 | **Help Needed** | 1 câu hỏi ở cuối Màn hình 3: *"Chốt xong rồi có nút copy nhanh gửi qua Zalo không?"* |
 | **Correction / Recovery** | Dùng được `✎ Sửa` + `Lưu sửa` và thấy nút `↶ Hoàn tác (Undo)` sẵn sàng; chưa cần dùng `Báo AI sai` hay `Reset`. |
+| **Counter-evidence** | Khác kỳ vọng ban đầu rằng người dùng sẽ kiểm tra nguồn cho mọi dòng, tester bỏ qua `Xem nguồn` ở các dòng gắn nhãn `Có căn cứ` (như dòng Minh) và chỉ kiểm tra dòng `Chưa rõ`. |
 
 ### Ghi chú bổ sung – Option 1
 - **Câu nói đáng chú ý:** *"Tách Nhóm trưởng ra riêng thế này hợp lý, đỡ bị lẫn vào task của member."*
