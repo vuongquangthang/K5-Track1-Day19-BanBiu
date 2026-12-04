@@ -34,7 +34,7 @@
   - **Option 3:** Bảng mặc định có 3 dòng (không hiện dòng của Nhóm trưởng trong bảng chính); người dùng dễ hiểu nhầm ô tick xác nhận là gửi thật.
 
 ### 2.2. Interpreted – Diễn giải ban đầu *(suy luận, không khẳng định tuyệt đối)*
-- Hai phiên thực tế cho thấy **sự đánh đổi rõ rệt theo vai trò**: QA công ty game (`2A202603599`) ưu tiên **tốc độ bản nháp** của Option 1, trong khi nhóm trưởng đồ án (`2A202603518`) ưu tiên **niềm tin & quyền kiểm soát** của Option 2 do lo ngại AI ghi sai deadline.
+- Hai phiên thực tế cho thấy **sự đánh đổi rõ rệt theo vai trò**: QA công ty game (`2A202603599`) ưu tiên **tốc độ bản nháp** của Option 1, trong khi nhóm trưởng đồ án (`2A202603518`) ưu tiên **niềm tin & quyền kiểm soát** của Option 2 do lo ngại AI ghi sai deadline. Một kịch bản mô phỏng còn lại (`2A202603855`) chỉ dùng để gợi ý hướng kiểm tra thêm, chưa thể kết luận ưu tiên chung của người dùng.
 - Ở Option 1, nút `Xem nguồn` và nhãn `Chưa rõ` / *"dự kiến"* chưa đủ nổi bật nên người dùng dễ đọc lướt thành deadline chốt; ở Option 3, ranh giới mô phỏng ở bước tick xác nhận vẫn có nguy cơ gây hiểu nhầm là gửi thật.
 
 ### 2.3. Decided – Next Change (Đúng 1 thay đổi ưu tiên dựa trên bằng chứng)

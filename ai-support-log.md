@@ -27,4 +27,6 @@
 
 ## 3. Nhật ký sử dụng AI của Nguyễn Xuân Hùng (`2A202603599` – Option 3)
 
-- *(Để trống để Nguyễn Xuân Hùng tự bổ sung chi tiết công cụ và các điểm tự chỉnh sửa trong quá trình dựng Option 3, chạy `test.cjs`, và bóc băng phiên kiểm thử Discord.)*
+- **Công cụ:** ChatGPT/Codex hỗ trợ xây dựng Option 3, kiểm tra mã và viết tài liệu; hỗ trợ xử lý bản ghi Discord, bản chép tự động và dự thảo phiếu phản hồi.
+- **Vai trò của người thực hiện:** Nguyễn Xuân Hùng điều phối phiên thử, xác nhận người thử là QA của một công ty game đã tham gia Day 17, tự chỉnh sửa phiếu trên GitHub và xác nhận tester chọn Option 1, đồng thời nhận xét UX/UI cần cải thiện.
+- **Giới hạn và chỉnh sửa:** Bản chép tự động không phân biệt chắc chắn người nói và có lỗi nhận dạng; nội dung phiếu diễn đạt lại thay vì giả làm trích dẫn nguyên văn. Phần đánh đổi chưa được tester xác nhận được đánh dấu là suy luận; chức năng gửi và nhắc của Option 3 là mô phỏng.
